@@ -1,0 +1,1 @@
+kick_left,kick_right,open,throw

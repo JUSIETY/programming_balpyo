@@ -1,0 +1,24 @@
+﻿file,weapon,action,description_ko,frames,fps,duration_s,game_sync_speed_mps,foot_estimated_speed_mps,mean_body_height_m,game_handle,game_animation,source_khm,time_reversed
+rifle/walk_forward_weapon_low.csv,rifle,walk_forward_weapon_low,무기 내리고 전진,21,30,0.6667,2.4,2.08,0.868,walk_low,rifle_character_walk_low_f,khm/rifle/walk_front_low.khm,no
+rifle/walk_forward_aim.csv,rifle,walk_forward_aim,조준하며 전진,21,30,0.6667,2.4,2.08,0.868,walk,rifle_character_walk_aim_f,khm/rifle/walk_front_aim.khm,no
+rifle/walk_backward_aim.csv,rifle,walk_backward_aim,조준하며 후진,21,30,0.6667,2.4,1.99,0.868,walk_b,rifle_character_walk_aim_b,khm/rifle/walk_back_aim.khm,no
+rifle/strafe_right_aim.csv,rifle,strafe_right_aim,조준하며 오른쪽 옆걸음,21,30,0.6667,1.5,1.04,0.868,strafe_l,rifle_character_walk_aim_l,khm/rifle/walk_left_aim.khm,no
+rifle/strafe_left_aim.csv,rifle,strafe_left_aim,조준하며 왼쪽 옆걸음,21,30,0.6667,1.5,1.11,0.868,strafe_r,rifle_character_walk_aim_r,khm/rifle/walk_right_aim.khm,no
+rifle/crouch_walk_forward.csv,rifle,crouch_walk_forward,앉아서 전진,35,30,1.1333,,1.23,0.517,walk_crouch,rifle_character_crouch_walk,khm/rifle/crouch_walk.khm,no
+rifle/crouch_walk_backward.csv,rifle,crouch_walk_backward,앉아서 후진,35,30,1.1333,,1.23,0.517,walk_crouch_b,rifle_character_crouch_walk_b,khm/rifle/crouch_walk.khm,yes
+rifle/sprint_forward.csv,rifle,sprint_forward,전력질주,25,30,0.8000,3.2,4.73,0.893,sprint,rifle_character_sprint_f,khm/rifle/sprint.khm,no
+pistol/walk_forward_weapon_low.csv,pistol,walk_forward_weapon_low,무기 내리고 전진,21,30,0.6667,2.4,2.08,0.868,walk_low,pistol_character_walk_low_f,khm/pistol/walk_front_low.khm,no
+pistol/walk_forward_aim.csv,pistol,walk_forward_aim,조준하며 전진,21,30,0.6667,2.4,2.08,0.868,walk,pistol_character_walk_aim_f,khm/pistol/walk_front_aim.khm,no
+pistol/walk_backward_aim.csv,pistol,walk_backward_aim,조준하며 후진,21,30,0.6667,2.4,1.99,0.868,walk_b,pistol_character_walk_aim_b,khm/pistol/walk_back_aim.khm,no
+pistol/strafe_right_aim.csv,pistol,strafe_right_aim,조준하며 오른쪽 옆걸음,21,30,0.6667,1.5,1.04,0.883,strafe_l,pistol_character_walk_aim_l,khm/pistol/walk_left_aim.khm,no
+pistol/strafe_left_aim.csv,pistol,strafe_left_aim,조준하며 왼쪽 옆걸음,21,30,0.6667,1.5,1.11,0.875,strafe_r,pistol_character_walk_aim_r,khm/pistol/walk_right_aim.khm,no
+pistol/crouch_walk_forward.csv,pistol,crouch_walk_forward,앉아서 전진,35,30,1.1333,,1.23,0.517,walk_crouch,pistol_character_crouch_walk,khm/pistol/crouch_walk.khm,no
+pistol/crouch_walk_backward.csv,pistol,crouch_walk_backward,앉아서 후진,35,30,1.1333,,1.23,0.517,walk_crouch_b,pistol_character_crouch_walk_b,khm/pistol/crouch_walk.khm,yes
+pistol/sprint_forward.csv,pistol,sprint_forward,전력질주,25,30,0.8000,2.8,4.73,0.893,sprint,pistol_character_sprint_f,khm/pistol/sprint.khm,no
+shield/walk_forward_weapon_low.csv,shield,walk_forward_weapon_low,무기 내리고 전진,21,30,0.6667,2.4,2.08,0.879,walk_low,pistol_shield_character_walk_low_f,khm/pistol_shield/walk_front_low.khm,no
+shield/walk_forward_aim.csv,shield,walk_forward_aim,조준하며 전진,21,30,0.6667,2.4,2.08,0.879,walk,pistol_shield_character_walk_aim_f,khm/pistol_shield/walk_front_aim.khm,no
+shield/strafe_right_aim.csv,shield,strafe_right_aim,조준하며 오른쪽 옆걸음,21,30,0.6667,1.5,1.04,0.883,strafe_l,pistol_shield_character_walk_aim_l,khm/pistol_shield/walk_left_aim.khm,no
+shield/strafe_left_aim.csv,shield,strafe_left_aim,조준하며 왼쪽 옆걸음,21,30,0.6667,1.5,1.11,0.878,strafe_r,pistol_shield_character_walk_aim_r,khm/pistol_shield/walk_right_aim.khm,no
+unarmed/walk_forward.csv,unarmed,walk_forward,맨손 걷기,21,30,0.6667,2.6,2.08,0.934,walk,walk_weaponless,khm/unarmed/walk_weaponless.khm,no
+unarmed/crouch_walk_forward.csv,unarmed,crouch_walk_forward,앉아서 전진,35,30,1.1333,1.0,1.23,0.465,walk_crouch,crouch_walk_weaponless,khm/unarmed/crouch_walk.khm,no
+unarmed/run_forward.csv,unarmed,run_forward,맨손 달리기,25,30,0.8000,2.8,4.73,0.862,sprint,run_weaponless,khm/unarmed/run_weaponless.khm,no

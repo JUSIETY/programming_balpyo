@@ -1,0 +1,3114 @@
+[WARNING] _isaac_sim is present but _isaac_sim\setup_conda_env.bat is missing; Isaac Sim env vars not exported. 
+[WARNING] Re-extract the Isaac Sim Windows zip if you intend to use the bundled binary. 
+[INFO] Using Python: "C:\IsaacLab\_isaac_sim\kit\python\python.exe"
+[DK2] C:\IsaacLab\scripts\reinforcement_learning\train.py --rl_library rsl_rl --task DK2-Track-G1-v0 --num_envs 2048 --max_iterations 1000 --device cuda:0
+[DK2] 기록 위치: logs/rsl_rl/dk2_g1_walk_rifle_walk_backward_aim
+[INFO]: Parsing configuration from: g1_env_cfg:G1DK2EnvCfg
+[INFO]: Parsing configuration from: g1_agent:G1DK2PPORunnerCfg
+Loading user config located at: 'c:/isaaclab/_isaac_sim/kit/data/Kit/IsaacLab/3.0/user.config.json'
+2026-12-25T13:23:10Z [0ms] [Warning] [omni.ext.plugin] [ext: isaaclab_visualizers] Extensions config 'extension.toml' doesn't exist 'c:/isaaclab/source/isaaclab_visualizers' or 'c:/isaaclab/source/isaaclab_visualizers/config'
+2026-12-25T13:23:10Z [294ms] [Warning] [omni.usd_config.extension] Enable omni.materialx.libs extension to use MaterialX
+[ISAACLAB] AppLauncher initialization complete
+[INFO] Logging experiment in directory: C:\IsaacLab\logs\rsl_rl\dk2_g1_walk_rifle_walk_backward_aim
+Exact experiment name requested from command line: 2026-12-25_22-23-12
+2026-12-25T13:23:12Z [1,838ms] [Warning] [isaaclab_rl_train_rsl_rl] IO descriptors are only supported for manager based RL environments. No IO descriptors will be exported.
+2026-12-25T13:23:13Z [3,351ms] [Warning] [isaaclab_physx.physics.physx_manager] TGS solver with enable_external_forces_every_iteration=False may cause noisy velocities.
+[INFO]: Base environment:
+	Environment device    : cuda:0
+	Environment seed      : 42
+	Physics step-size     : 0.005
+	Rendering step-size   : 0.02
+	Environment step-size : 0.02
+[INFO]: libcarb.so unavailable — Fabric notice suspension disabled (Linux x86_64 only)
+[INFO]: Registered backend 'physx' for factory Articulation.
+[INFO]: Time taken for scene creation Last: 9.149052 s, Mean: 9.149052 s, Std: 0.000000 s, N: 1
+[INFO]: Scene manager:  <class InteractiveScene>
+	Number of environments: 2048
+	Environment spacing   : 4.0
+	Source prim name      : /World/envs/env_0
+	Global prim paths     : []
+	Replicate physics     : True
+[INFO]: Starting the simulation. This may take a few seconds. Please wait...
+2026-12-25T13:23:37Z [26,929ms] [Warning] [usdrt.population.plugin] Last global time was not created. Did you call setEnableUsdNoticeHandling?
+[INFO]: Simulation parameters for joints in /World/envs/env_.*/Robot:
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|                                                        Simulation Joint Information (Prim path: /World/envs/env_.*/Robot)                                                       |
++-------+----------------------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+| Index | Name                       | Stiffness | Damping | Armature | Static Friction | Dynamic Friction | Viscous Friction | Position Limits | Velocity Limits | Effort Limits |
++-------+----------------------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+|   0   | left_hip_pitch_joint       |  200.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.350, 3.050] |      32.000     |    300.000    |
+|   1   | right_hip_pitch_joint      |  200.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.350, 3.050] |      32.000     |    300.000    |
+|   2   | torso_joint                |  200.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.618, 2.618] |      32.000     |    300.000    |
+|   3   | left_hip_roll_joint        |  150.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.260, 2.530] |      32.000     |    300.000    |
+|   4   | right_hip_roll_joint       |  150.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.530, 0.260] |      32.000     |    300.000    |
+|   5   | left_shoulder_pitch_joint  |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.967, 2.792] |      53.000     |    300.000    |
+|   6   | right_shoulder_pitch_joint |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.967, 2.792] |      53.000     |    300.000    |
+|   7   | left_hip_yaw_joint         |  150.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.750, 2.750] |      32.000     |    300.000    |
+|   8   | right_hip_yaw_joint        |  150.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-2.750, 2.750] |      32.000     |    300.000    |
+|   9   | left_shoulder_roll_joint   |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-1.588, 2.251] |      53.000     |    300.000    |
+|   10  | right_shoulder_roll_joint  |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.251, 1.588] |      53.000     |    300.000    |
+|   11  | left_knee_joint            |  200.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.335, 2.545] |      20.000     |    300.000    |
+|   12  | right_knee_joint           |  200.000  |  5.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.335, 2.545] |      20.000     |    300.000    |
+|   13  | left_shoulder_yaw_joint    |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.618, 2.618] |      53.000     |    300.000    |
+|   14  | right_shoulder_yaw_joint   |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.618, 2.618] |      53.000     |    300.000    |
+|   15  | left_ankle_pitch_joint     |   20.000  |  2.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.680, 0.730] |      53.000     |     20.000    |
+|   16  | right_ankle_pitch_joint    |   20.000  |  2.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.680, 0.730] |      53.000     |     20.000    |
+|   17  | left_elbow_pitch_joint     |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-0.227, 3.421] |      53.000     |    300.000    |
+|   18  | right_elbow_pitch_joint    |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-0.227, 3.421] |      53.000     |    300.000    |
+|   19  | left_ankle_roll_joint      |   20.000  |  2.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.262, 0.262] |      53.000     |     20.000    |
+|   20  | right_ankle_roll_joint     |   20.000  |  2.000  |  0.010   |      0.000      |      0.000       |      0.000       | [-0.262, 0.262] |      53.000     |     20.000    |
+|   21  | left_elbow_roll_joint      |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.094, 2.094] |      53.000     |    300.000    |
+|   22  | right_elbow_roll_joint     |   40.000  |  10.000 |  0.010   |      0.000      |      0.000       |      0.000       | [-2.094, 2.094] |      53.000     |    300.000    |
+|   23  | left_five_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.840, 0.300] |      23.000     |    300.000    |
+|   24  | left_three_joint           |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.840, 0.300] |      23.000     |    300.000    |
+|   25  | left_zero_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-0.524, 0.524] |      23.000     |    300.000    |
+|   26  | right_five_joint           |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-0.300, 1.840] |      23.000     |    300.000    |
+|   27  | right_three_joint          |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-0.300, 1.840] |      23.000     |    300.000    |
+|   28  | right_zero_joint           |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-0.524, 0.524] |      23.000     |    300.000    |
+|   29  | left_six_joint             |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.840, 0.000] |      23.000     |    300.000    |
+|   30  | left_four_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.840, 0.000] |      23.000     |    300.000    |
+|   31  | left_one_joint             |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.000, 1.200] |      23.000     |    300.000    |
+|   32  | right_six_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       |  [0.000, 1.840] |      23.000     |    300.000    |
+|   33  | right_four_joint           |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       |  [0.000, 1.840] |      23.000     |    300.000    |
+|   34  | right_one_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.200, 1.000] |      23.000     |    300.000    |
+|   35  | left_two_joint             |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       |  [0.000, 1.840] |      23.000     |    300.000    |
+|   36  | right_two_joint            |   40.000  |  10.000 |  0.001   |      0.000      |      0.000       |      0.000       | [-1.840, 0.000] |      23.000     |    300.000    |
++-------+----------------------------+-----------+---------+----------+-----------------+------------------+------------------+-----------------+-----------------+---------------+
+[INFO]: Time taken for simulation start Last: 23.830045 s, Mean: 23.830045 s, Std: 0.000000 s, N: 1
+[INFO]: Completed setting up the environment...
+[DK2] 모션 walk_backward_aim.npz: 9.98초
+[DK2] 로봇 구조 확인: 일치 (최대 1.0 cm)
+--------------------------------------------------------------------------------
+Resolved observation sets: 
+	 actor :  ['policy']
+	 critic :  ['policy']
+--------------------------------------------------------------------------------
+Actor Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (distribution): GaussianDistribution()
+  (mlp): MLP(
+    (0): Linear(in_features=134, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=23, bias=True)
+  )
+)
+Critic Model: MLPModel(
+  (obs_normalizer): EmpiricalNormalization()
+  (mlp): MLP(
+    (0): Linear(in_features=134, out_features=512, bias=True)
+    (1): ELU(alpha=1.0)
+    (2): Linear(in_features=512, out_features=256, bias=True)
+    (3): ELU(alpha=1.0)
+    (4): Linear(in_features=256, out_features=128, bias=True)
+    (5): ELU(alpha=1.0)
+    (6): Linear(in_features=128, out_features=1, bias=True)
+  )
+)
+Storing git diff for 'IsaacLab' in: C:\IsaacLab\logs\rsl_rl\dk2_g1_walk_rifle_walk_backward_aim\2026-12-25_22-23-12\git\IsaacLab.diff
+################################################################################
+[1m                           Learning iteration 0/1000                            [0m 
+
+                            Total steps: 49152 
+                       Steps per second: 12810 
+                        Collection time: 3.098s 
+                          Learning time: 0.738s 
+                        Mean value loss: 0.1848
+                    Mean surrogate loss: 0.0321
+                      Mean entropy loss: 11.5668
+                            Mean reward: 0.42
+                    Mean episode length: 23.87
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.0808
+                       DK2/body_error_m: 0.0977
+                    DK2/joint_error_rad: 0.0873
+--------------------------------------------------------------------------------
+                         Iteration time: 3.84s
+                           Time elapsed: 00:00:03
+                                    ETA: 01:03:52
+
+################################################################################
+[1m                           Learning iteration 1/1000                            [0m 
+
+                            Total steps: 98304 
+                       Steps per second: 17246 
+                        Collection time: 2.631s 
+                          Learning time: 0.219s 
+                        Mean value loss: 0.1443
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 11.5807
+                            Mean reward: 0.44
+                    Mean episode length: 24.58
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1075
+                       DK2/body_error_m: 0.1232
+                    DK2/joint_error_rad: 0.0913
+--------------------------------------------------------------------------------
+                         Iteration time: 2.85s
+                           Time elapsed: 00:00:06
+                                    ETA: 00:55:36
+
+################################################################################
+[1m                           Learning iteration 2/1000                            [0m 
+
+                            Total steps: 147456 
+                       Steps per second: 17731 
+                        Collection time: 2.580s 
+                          Learning time: 0.192s 
+                        Mean value loss: 0.0679
+                    Mean surrogate loss: -0.0136
+                      Mean entropy loss: 11.6000
+                            Mean reward: 0.56
+                    Mean episode length: 26.46
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1128
+                       DK2/body_error_m: 0.1283
+                    DK2/joint_error_rad: 0.0916
+--------------------------------------------------------------------------------
+                         Iteration time: 2.77s
+                           Time elapsed: 00:00:09
+                                    ETA: 00:52:23
+
+################################################################################
+[1m                           Learning iteration 3/1000                            [0m 
+
+                            Total steps: 196608 
+                       Steps per second: 18272 
+                        Collection time: 2.481s 
+                          Learning time: 0.209s 
+                        Mean value loss: 0.0521
+                    Mean surrogate loss: -0.0161
+                      Mean entropy loss: 11.5957
+                            Mean reward: 0.54
+                    Mean episode length: 26.86
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1159
+                       DK2/body_error_m: 0.1314
+                    DK2/joint_error_rad: 0.0916
+--------------------------------------------------------------------------------
+                         Iteration time: 2.69s
+                           Time elapsed: 00:00:12
+                                    ETA: 00:50:25
+
+################################################################################
+[1m                           Learning iteration 4/1000                            [0m 
+
+                            Total steps: 245760 
+                       Steps per second: 18523 
+                        Collection time: 2.448s 
+                          Learning time: 0.205s 
+                        Mean value loss: 0.0445
+                    Mean surrogate loss: -0.0135
+                      Mean entropy loss: 11.5801
+                            Mean reward: 0.71
+                    Mean episode length: 28.98
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1212
+                       DK2/body_error_m: 0.1346
+                    DK2/joint_error_rad: 0.0913
+--------------------------------------------------------------------------------
+                         Iteration time: 2.65s
+                           Time elapsed: 00:00:14
+                                    ETA: 00:49:05
+
+################################################################################
+[1m                           Learning iteration 5/1000                            [0m 
+
+                            Total steps: 294912 
+                       Steps per second: 18355 
+                        Collection time: 2.483s 
+                          Learning time: 0.195s 
+                        Mean value loss: 0.0407
+                    Mean surrogate loss: -0.0109
+                      Mean entropy loss: 11.5744
+                            Mean reward: 0.83
+                    Mean episode length: 31.19
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1262
+                       DK2/body_error_m: 0.1382
+                    DK2/joint_error_rad: 0.0910
+--------------------------------------------------------------------------------
+                         Iteration time: 2.68s
+                           Time elapsed: 00:00:17
+                                    ETA: 00:48:15
+
+################################################################################
+[1m                           Learning iteration 6/1000                            [0m 
+
+                            Total steps: 344064 
+                       Steps per second: 18520 
+                        Collection time: 2.452s 
+                          Learning time: 0.202s 
+                        Mean value loss: 0.0396
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 11.5585
+                            Mean reward: 0.82
+                    Mean episode length: 31.47
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1308
+                       DK2/body_error_m: 0.1404
+                    DK2/joint_error_rad: 0.0907
+--------------------------------------------------------------------------------
+                         Iteration time: 2.65s
+                           Time elapsed: 00:00:20
+                                    ETA: 00:47:36
+
+################################################################################
+[1m                           Learning iteration 7/1000                            [0m 
+
+                            Total steps: 393216 
+                       Steps per second: 18673 
+                        Collection time: 2.428s 
+                          Learning time: 0.204s 
+                        Mean value loss: 0.0369
+                    Mean surrogate loss: -0.0148
+                      Mean entropy loss: 11.5122
+                            Mean reward: 0.92
+                    Mean episode length: 33.62
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1327
+                       DK2/body_error_m: 0.1419
+                    DK2/joint_error_rad: 0.0903
+--------------------------------------------------------------------------------
+                         Iteration time: 2.63s
+                           Time elapsed: 00:00:22
+                                    ETA: 00:47:02
+
+################################################################################
+[1m                           Learning iteration 8/1000                            [0m 
+
+                            Total steps: 442368 
+                       Steps per second: 20111 
+                        Collection time: 2.301s 
+                          Learning time: 0.143s 
+                        Mean value loss: 0.0345
+                    Mean surrogate loss: -0.0136
+                      Mean entropy loss: 11.4798
+                            Mean reward: 0.87
+                    Mean episode length: 32.64
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1330
+                       DK2/body_error_m: 0.1417
+                    DK2/joint_error_rad: 0.0909
+--------------------------------------------------------------------------------
+                         Iteration time: 2.44s
+                           Time elapsed: 00:00:25
+                                    ETA: 00:46:15
+
+################################################################################
+[1m                           Learning iteration 9/1000                            [0m 
+
+                            Total steps: 491520 
+                       Steps per second: 24191 
+                        Collection time: 1.876s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0286
+                    Mean surrogate loss: -0.0148
+                      Mean entropy loss: 11.4335
+                            Mean reward: 0.95
+                    Mean episode length: 33.50
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1351
+                       DK2/body_error_m: 0.1424
+                    DK2/joint_error_rad: 0.0903
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:00:27
+                                    ETA: 00:44:56
+
+################################################################################
+[1m                           Learning iteration 10/1000                           [0m 
+
+                            Total steps: 540672 
+                       Steps per second: 21749 
+                        Collection time: 2.089s 
+                          Learning time: 0.171s 
+                        Mean value loss: 0.0264
+                    Mean surrogate loss: -0.0147
+                      Mean entropy loss: 11.3880
+                            Mean reward: 0.95
+                    Mean episode length: 33.33
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1370
+                       DK2/body_error_m: 0.1438
+                    DK2/joint_error_rad: 0.0904
+--------------------------------------------------------------------------------
+                         Iteration time: 2.26s
+                           Time elapsed: 00:00:29
+                                    ETA: 00:44:12
+
+################################################################################
+[1m                           Learning iteration 11/1000                           [0m 
+
+                            Total steps: 589824 
+                       Steps per second: 23195 
+                        Collection time: 1.982s 
+                          Learning time: 0.137s 
+                        Mean value loss: 0.0271
+                    Mean surrogate loss: -0.0142
+                      Mean entropy loss: 11.3145
+                            Mean reward: 0.96
+                    Mean episode length: 34.49
+                        Mean action std: 0.40
+                       DK2/root_error_m: 0.1343
+                       DK2/body_error_m: 0.1409
+                    DK2/joint_error_rad: 0.0895
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:00:31
+                                    ETA: 00:43:23
+
+################################################################################
+[1m                           Learning iteration 12/1000                           [0m 
+
+                            Total steps: 638976 
+                       Steps per second: 23202 
+                        Collection time: 1.969s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0281
+                    Mean surrogate loss: -0.0138
+                      Mean entropy loss: 11.2519
+                            Mean reward: 1.14
+                    Mean episode length: 35.45
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1387
+                       DK2/body_error_m: 0.1448
+                    DK2/joint_error_rad: 0.0895
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:00:33
+                                    ETA: 00:42:41
+
+################################################################################
+[1m                           Learning iteration 13/1000                           [0m 
+
+                            Total steps: 688128 
+                       Steps per second: 23295 
+                        Collection time: 1.968s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0304
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: 11.1815
+                            Mean reward: 1.06
+                    Mean episode length: 34.77
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1369
+                       DK2/body_error_m: 0.1430
+                    DK2/joint_error_rad: 0.0891
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:00:35
+                                    ETA: 00:42:04
+
+################################################################################
+[1m                           Learning iteration 14/1000                           [0m 
+
+                            Total steps: 737280 
+                       Steps per second: 23992 
+                        Collection time: 1.901s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0298
+                    Mean surrogate loss: -0.0144
+                      Mean entropy loss: 11.1163
+                            Mean reward: 1.06
+                    Mean episode length: 34.81
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1359
+                       DK2/body_error_m: 0.1426
+                    DK2/joint_error_rad: 0.0882
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:00:37
+                                    ETA: 00:41:28
+
+################################################################################
+[1m                           Learning iteration 15/1000                           [0m 
+
+                            Total steps: 786432 
+                       Steps per second: 21866 
+                        Collection time: 2.090s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0311
+                    Mean surrogate loss: -0.0144
+                      Mean entropy loss: 11.0289
+                            Mean reward: 1.19
+                    Mean episode length: 35.40
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1375
+                       DK2/body_error_m: 0.1445
+                    DK2/joint_error_rad: 0.0883
+--------------------------------------------------------------------------------
+                         Iteration time: 2.25s
+                           Time elapsed: 00:00:40
+                                    ETA: 00:41:08
+
+################################################################################
+[1m                           Learning iteration 16/1000                           [0m 
+
+                            Total steps: 835584 
+                       Steps per second: 22958 
+                        Collection time: 2.003s 
+                          Learning time: 0.138s 
+                        Mean value loss: 0.0301
+                    Mean surrogate loss: -0.0139
+                      Mean entropy loss: 10.9620
+                            Mean reward: 1.14
+                    Mean episode length: 36.08
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1379
+                       DK2/body_error_m: 0.1444
+                    DK2/joint_error_rad: 0.0879
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:00:42
+                                    ETA: 00:40:45
+
+################################################################################
+[1m                           Learning iteration 17/1000                           [0m 
+
+                            Total steps: 884736 
+                       Steps per second: 24275 
+                        Collection time: 1.883s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0323
+                    Mean surrogate loss: -0.0130
+                      Mean entropy loss: 10.8991
+                            Mean reward: 1.21
+                    Mean episode length: 37.25
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1371
+                       DK2/body_error_m: 0.1439
+                    DK2/joint_error_rad: 0.0878
+--------------------------------------------------------------------------------
+                         Iteration time: 2.02s
+                           Time elapsed: 00:00:44
+                                    ETA: 00:40:17
+
+################################################################################
+[1m                           Learning iteration 18/1000                           [0m 
+
+                            Total steps: 933888 
+                       Steps per second: 23632 
+                        Collection time: 1.935s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0322
+                    Mean surrogate loss: -0.0131
+                      Mean entropy loss: 10.8364
+                            Mean reward: 1.28
+                    Mean episode length: 37.86
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1411
+                       DK2/body_error_m: 0.1472
+                    DK2/joint_error_rad: 0.0879
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:00:46
+                                    ETA: 00:39:55
+
+################################################################################
+[1m                           Learning iteration 19/1000                           [0m 
+
+                            Total steps: 983040 
+                       Steps per second: 23286 
+                        Collection time: 1.968s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0331
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: 10.7948
+                            Mean reward: 1.31
+                    Mean episode length: 38.86
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1397
+                       DK2/body_error_m: 0.1456
+                    DK2/joint_error_rad: 0.0882
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:00:48
+                                    ETA: 00:39:36
+
+################################################################################
+[1m                           Learning iteration 20/1000                           [0m 
+
+                            Total steps: 1032192 
+                       Steps per second: 23883 
+                        Collection time: 1.901s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0343
+                    Mean surrogate loss: -0.0123
+                      Mean entropy loss: 10.7232
+                            Mean reward: 1.35
+                    Mean episode length: 39.34
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1403
+                       DK2/body_error_m: 0.1465
+                    DK2/joint_error_rad: 0.0882
+--------------------------------------------------------------------------------
+                         Iteration time: 2.06s
+                           Time elapsed: 00:00:50
+                                    ETA: 00:39:17
+
+################################################################################
+[1m                           Learning iteration 21/1000                           [0m 
+
+                            Total steps: 1081344 
+                       Steps per second: 21832 
+                        Collection time: 2.106s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0350
+                    Mean surrogate loss: -0.0116
+                      Mean entropy loss: 10.6890
+                            Mean reward: 1.38
+                    Mean episode length: 39.10
+                        Mean action std: 0.39
+                       DK2/root_error_m: 0.1389
+                       DK2/body_error_m: 0.1452
+                    DK2/joint_error_rad: 0.0887
+--------------------------------------------------------------------------------
+                         Iteration time: 2.25s
+                           Time elapsed: 00:00:52
+                                    ETA: 00:39:07
+
+################################################################################
+[1m                           Learning iteration 22/1000                           [0m 
+
+                            Total steps: 1130496 
+                       Steps per second: 21891 
+                        Collection time: 2.092s 
+                          Learning time: 0.153s 
+                        Mean value loss: 0.0356
+                    Mean surrogate loss: -0.0125
+                      Mean entropy loss: 10.6276
+                            Mean reward: 1.43
+                    Mean episode length: 39.97
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1423
+                       DK2/body_error_m: 0.1478
+                    DK2/joint_error_rad: 0.0888
+--------------------------------------------------------------------------------
+                         Iteration time: 2.25s
+                           Time elapsed: 00:00:55
+                                    ETA: 00:38:58
+
+################################################################################
+[1m                           Learning iteration 23/1000                           [0m 
+
+                            Total steps: 1179648 
+                       Steps per second: 22379 
+                        Collection time: 2.036s 
+                          Learning time: 0.160s 
+                        Mean value loss: 0.0360
+                    Mean surrogate loss: -0.0125
+                      Mean entropy loss: 10.5927
+                            Mean reward: 1.50
+                    Mean episode length: 41.36
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1426
+                       DK2/body_error_m: 0.1478
+                    DK2/joint_error_rad: 0.0885
+--------------------------------------------------------------------------------
+                         Iteration time: 2.20s
+                           Time elapsed: 00:00:57
+                                    ETA: 00:38:48
+
+################################################################################
+[1m                           Learning iteration 24/1000                           [0m 
+
+                            Total steps: 1228800 
+                       Steps per second: 23725 
+                        Collection time: 1.921s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0378
+                    Mean surrogate loss: -0.0132
+                      Mean entropy loss: 10.5327
+                            Mean reward: 1.51
+                    Mean episode length: 40.97
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1400
+                       DK2/body_error_m: 0.1461
+                    DK2/joint_error_rad: 0.0881
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:00:59
+                                    ETA: 00:38:33
+
+################################################################################
+[1m                           Learning iteration 25/1000                           [0m 
+
+                            Total steps: 1277952 
+                       Steps per second: 23316 
+                        Collection time: 1.958s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0376
+                    Mean surrogate loss: -0.0121
+                      Mean entropy loss: 10.4824
+                            Mean reward: 1.69
+                    Mean episode length: 44.45
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1406
+                       DK2/body_error_m: 0.1465
+                    DK2/joint_error_rad: 0.0885
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:01:01
+                                    ETA: 00:38:21
+
+################################################################################
+[1m                           Learning iteration 26/1000                           [0m 
+
+                            Total steps: 1327104 
+                       Steps per second: 22662 
+                        Collection time: 2.020s 
+                          Learning time: 0.149s 
+                        Mean value loss: 0.0389
+                    Mean surrogate loss: -0.0122
+                      Mean entropy loss: 10.4321
+                            Mean reward: 1.61
+                    Mean episode length: 42.74
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1422
+                       DK2/body_error_m: 0.1486
+                    DK2/joint_error_rad: 0.0890
+--------------------------------------------------------------------------------
+                         Iteration time: 2.17s
+                           Time elapsed: 00:01:03
+                                    ETA: 00:38:12
+
+################################################################################
+[1m                           Learning iteration 27/1000                           [0m 
+
+                            Total steps: 1376256 
+                       Steps per second: 22277 
+                        Collection time: 2.067s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0392
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: 10.3718
+                            Mean reward: 1.69
+                    Mean episode length: 44.01
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1419
+                       DK2/body_error_m: 0.1484
+                    DK2/joint_error_rad: 0.0891
+--------------------------------------------------------------------------------
+                         Iteration time: 2.21s
+                           Time elapsed: 00:01:05
+                                    ETA: 00:38:04
+
+################################################################################
+[1m                           Learning iteration 28/1000                           [0m 
+
+                            Total steps: 1425408 
+                       Steps per second: 21952 
+                        Collection time: 2.091s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0394
+                    Mean surrogate loss: -0.0113
+                      Mean entropy loss: 10.3313
+                            Mean reward: 1.73
+                    Mean episode length: 44.92
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1437
+                       DK2/body_error_m: 0.1493
+                    DK2/joint_error_rad: 0.0890
+--------------------------------------------------------------------------------
+                         Iteration time: 2.24s
+                           Time elapsed: 00:01:08
+                                    ETA: 00:37:58
+
+################################################################################
+[1m                           Learning iteration 29/1000                           [0m 
+
+                            Total steps: 1474560 
+                       Steps per second: 24139 
+                        Collection time: 1.884s 
+                          Learning time: 0.152s 
+                        Mean value loss: 0.0403
+                    Mean surrogate loss: -0.0134
+                      Mean entropy loss: 10.2915
+                            Mean reward: 1.89
+                    Mean episode length: 46.26
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1454
+                       DK2/body_error_m: 0.1502
+                    DK2/joint_error_rad: 0.0891
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:01:10
+                                    ETA: 00:37:46
+
+################################################################################
+[1m                           Learning iteration 30/1000                           [0m 
+
+                            Total steps: 1523712 
+                       Steps per second: 22947 
+                        Collection time: 1.974s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0432
+                    Mean surrogate loss: -0.0134
+                      Mean entropy loss: 10.2392
+                            Mean reward: 1.84
+                    Mean episode length: 46.58
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1463
+                       DK2/body_error_m: 0.1516
+                    DK2/joint_error_rad: 0.0900
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:01:12
+                                    ETA: 00:37:37
+
+################################################################################
+[1m                           Learning iteration 31/1000                           [0m 
+
+                            Total steps: 1572864 
+                       Steps per second: 22408 
+                        Collection time: 2.019s 
+                          Learning time: 0.174s 
+                        Mean value loss: 0.0453
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 10.1824
+                            Mean reward: 1.92
+                    Mean episode length: 46.76
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1458
+                       DK2/body_error_m: 0.1496
+                    DK2/joint_error_rad: 0.0895
+--------------------------------------------------------------------------------
+                         Iteration time: 2.19s
+                           Time elapsed: 00:01:14
+                                    ETA: 00:37:31
+
+################################################################################
+[1m                           Learning iteration 32/1000                           [0m 
+
+                            Total steps: 1622016 
+                       Steps per second: 23462 
+                        Collection time: 1.934s 
+                          Learning time: 0.161s 
+                        Mean value loss: 0.0459
+                    Mean surrogate loss: -0.0121
+                      Mean entropy loss: 10.1318
+                            Mean reward: 2.07
+                    Mean episode length: 49.50
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1503
+                       DK2/body_error_m: 0.1535
+                    DK2/joint_error_rad: 0.0900
+--------------------------------------------------------------------------------
+                         Iteration time: 2.09s
+                           Time elapsed: 00:01:16
+                                    ETA: 00:37:22
+
+################################################################################
+[1m                           Learning iteration 33/1000                           [0m 
+
+                            Total steps: 1671168 
+                       Steps per second: 23787 
+                        Collection time: 1.922s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0507
+                    Mean surrogate loss: -0.0124
+                      Mean entropy loss: 10.0760
+                            Mean reward: 2.14
+                    Mean episode length: 49.75
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1491
+                       DK2/body_error_m: 0.1528
+                    DK2/joint_error_rad: 0.0898
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:01:18
+                                    ETA: 00:37:12
+
+################################################################################
+[1m                           Learning iteration 34/1000                           [0m 
+
+                            Total steps: 1720320 
+                       Steps per second: 23030 
+                        Collection time: 1.980s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0550
+                    Mean surrogate loss: -0.0112
+                      Mean entropy loss: 10.0316
+                            Mean reward: 2.33
+                    Mean episode length: 52.87
+                        Mean action std: 0.38
+                       DK2/root_error_m: 0.1511
+                       DK2/body_error_m: 0.1549
+                    DK2/joint_error_rad: 0.0905
+--------------------------------------------------------------------------------
+                         Iteration time: 2.13s
+                           Time elapsed: 00:01:20
+                                    ETA: 00:37:05
+
+################################################################################
+[1m                           Learning iteration 35/1000                           [0m 
+
+                            Total steps: 1769472 
+                       Steps per second: 22997 
+                        Collection time: 1.994s 
+                          Learning time: 0.143s 
+                        Mean value loss: 0.0574
+                    Mean surrogate loss: -0.0107
+                      Mean entropy loss: 9.9916
+                            Mean reward: 2.34
+                    Mean episode length: 53.94
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1496
+                       DK2/body_error_m: 0.1525
+                    DK2/joint_error_rad: 0.0906
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:01:22
+                                    ETA: 00:36:58
+
+################################################################################
+[1m                           Learning iteration 36/1000                           [0m 
+
+                            Total steps: 1818624 
+                       Steps per second: 23097 
+                        Collection time: 1.987s 
+                          Learning time: 0.141s 
+                        Mean value loss: 0.0589
+                    Mean surrogate loss: -0.0128
+                      Mean entropy loss: 9.9286
+                            Mean reward: 2.34
+                    Mean episode length: 52.67
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1493
+                       DK2/body_error_m: 0.1521
+                    DK2/joint_error_rad: 0.0907
+--------------------------------------------------------------------------------
+                         Iteration time: 2.13s
+                           Time elapsed: 00:01:24
+                                    ETA: 00:36:51
+
+################################################################################
+[1m                           Learning iteration 37/1000                           [0m 
+
+                            Total steps: 1867776 
+                       Steps per second: 23236 
+                        Collection time: 1.959s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0629
+                    Mean surrogate loss: -0.0117
+                      Mean entropy loss: 9.8773
+                            Mean reward: 2.41
+                    Mean episode length: 54.43
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1522
+                       DK2/body_error_m: 0.1551
+                    DK2/joint_error_rad: 0.0910
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:01:27
+                                    ETA: 00:36:44
+
+################################################################################
+[1m                           Learning iteration 38/1000                           [0m 
+
+                            Total steps: 1916928 
+                       Steps per second: 22890 
+                        Collection time: 1.989s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0666
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 9.8248
+                            Mean reward: 2.56
+                    Mean episode length: 57.12
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1538
+                       DK2/body_error_m: 0.1573
+                    DK2/joint_error_rad: 0.0914
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:01:29
+                                    ETA: 00:36:38
+
+################################################################################
+[1m                           Learning iteration 39/1000                           [0m 
+
+                            Total steps: 1966080 
+                       Steps per second: 22850 
+                        Collection time: 2.012s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0685
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: 9.7781
+                            Mean reward: 2.72
+                    Mean episode length: 59.60
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1553
+                       DK2/body_error_m: 0.1582
+                    DK2/joint_error_rad: 0.0916
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:01:31
+                                    ETA: 00:36:33
+
+################################################################################
+[1m                           Learning iteration 40/1000                           [0m 
+
+                            Total steps: 2015232 
+                       Steps per second: 23602 
+                        Collection time: 1.931s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0716
+                    Mean surrogate loss: -0.0118
+                      Mean entropy loss: 9.7370
+                            Mean reward: 2.75
+                    Mean episode length: 58.71
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1533
+                       DK2/body_error_m: 0.1558
+                    DK2/joint_error_rad: 0.0915
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:01:33
+                                    ETA: 00:36:26
+
+################################################################################
+[1m                           Learning iteration 41/1000                           [0m 
+
+                            Total steps: 2064384 
+                       Steps per second: 22995 
+                        Collection time: 1.988s 
+                          Learning time: 0.149s 
+                        Mean value loss: 0.0729
+                    Mean surrogate loss: -0.0111
+                      Mean entropy loss: 9.6854
+                            Mean reward: 2.91
+                    Mean episode length: 62.14
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1569
+                       DK2/body_error_m: 0.1586
+                    DK2/joint_error_rad: 0.0922
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:01:35
+                                    ETA: 00:36:20
+
+################################################################################
+[1m                           Learning iteration 42/1000                           [0m 
+
+                            Total steps: 2113536 
+                       Steps per second: 24028 
+                        Collection time: 1.892s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0765
+                    Mean surrogate loss: -0.0126
+                      Mean entropy loss: 9.6351
+                            Mean reward: 3.02
+                    Mean episode length: 61.80
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1557
+                       DK2/body_error_m: 0.1576
+                    DK2/joint_error_rad: 0.0918
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:01:37
+                                    ETA: 00:36:13
+
+################################################################################
+[1m                           Learning iteration 43/1000                           [0m 
+
+                            Total steps: 2162688 
+                       Steps per second: 22713 
+                        Collection time: 2.005s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.0790
+                    Mean surrogate loss: -0.0120
+                      Mean entropy loss: 9.5955
+                            Mean reward: 2.93
+                    Mean episode length: 62.23
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1578
+                       DK2/body_error_m: 0.1596
+                    DK2/joint_error_rad: 0.0917
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:01:39
+                                    ETA: 00:36:08
+
+################################################################################
+[1m                           Learning iteration 44/1000                           [0m 
+
+                            Total steps: 2211840 
+                       Steps per second: 22007 
+                        Collection time: 2.092s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0849
+                    Mean surrogate loss: -0.0112
+                      Mean entropy loss: 9.5514
+                            Mean reward: 3.28
+                    Mean episode length: 65.55
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1559
+                       DK2/body_error_m: 0.1577
+                    DK2/joint_error_rad: 0.0921
+--------------------------------------------------------------------------------
+                         Iteration time: 2.23s
+                           Time elapsed: 00:01:42
+                                    ETA: 00:36:05
+
+################################################################################
+[1m                           Learning iteration 45/1000                           [0m 
+
+                            Total steps: 2260992 
+                       Steps per second: 23623 
+                        Collection time: 1.942s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0883
+                    Mean surrogate loss: -0.0102
+                      Mean entropy loss: 9.5077
+                            Mean reward: 3.18
+                    Mean episode length: 64.51
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1583
+                       DK2/body_error_m: 0.1601
+                    DK2/joint_error_rad: 0.0927
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:01:44
+                                    ETA: 00:35:59
+
+################################################################################
+[1m                           Learning iteration 46/1000                           [0m 
+
+                            Total steps: 2310144 
+                       Steps per second: 22527 
+                        Collection time: 2.032s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.1010
+                    Mean surrogate loss: -0.0103
+                      Mean entropy loss: 9.4620
+                            Mean reward: 3.30
+                    Mean episode length: 68.32
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1563
+                       DK2/body_error_m: 0.1592
+                    DK2/joint_error_rad: 0.0928
+--------------------------------------------------------------------------------
+                         Iteration time: 2.18s
+                           Time elapsed: 00:01:46
+                                    ETA: 00:35:55
+
+################################################################################
+[1m                           Learning iteration 47/1000                           [0m 
+
+                            Total steps: 2359296 
+                       Steps per second: 23805 
+                        Collection time: 1.921s 
+                          Learning time: 0.144s 
+                        Mean value loss: 0.0992
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 9.4097
+                            Mean reward: 3.12
+                    Mean episode length: 61.56
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1582
+                       DK2/body_error_m: 0.1605
+                    DK2/joint_error_rad: 0.0928
+--------------------------------------------------------------------------------
+                         Iteration time: 2.06s
+                           Time elapsed: 00:01:48
+                                    ETA: 00:35:49
+
+################################################################################
+[1m                           Learning iteration 48/1000                           [0m 
+
+                            Total steps: 2408448 
+                       Steps per second: 23215 
+                        Collection time: 1.978s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.1178
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: 9.3626
+                            Mean reward: 3.74
+                    Mean episode length: 72.61
+                        Mean action std: 0.37
+                       DK2/root_error_m: 0.1566
+                       DK2/body_error_m: 0.1591
+                    DK2/joint_error_rad: 0.0931
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:01:50
+                                    ETA: 00:35:44
+
+################################################################################
+[1m                           Learning iteration 49/1000                           [0m 
+
+                            Total steps: 2457600 
+                       Steps per second: 23501 
+                        Collection time: 1.947s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.1221
+                    Mean surrogate loss: -0.0107
+                      Mean entropy loss: 9.3267
+                            Mean reward: 3.87
+                    Mean episode length: 75.43
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1588
+                       DK2/body_error_m: 0.1613
+                    DK2/joint_error_rad: 0.0942
+--------------------------------------------------------------------------------
+                         Iteration time: 2.09s
+                           Time elapsed: 00:01:52
+                                    ETA: 00:35:39
+
+################################################################################
+[1m                           Learning iteration 50/1000                           [0m 
+
+                            Total steps: 2506752 
+                       Steps per second: 23148 
+                        Collection time: 1.968s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.1325
+                    Mean surrogate loss: -0.0105
+                      Mean entropy loss: 9.2995
+                            Mean reward: 3.66
+                    Mean episode length: 72.14
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1577
+                       DK2/body_error_m: 0.1607
+                    DK2/joint_error_rad: 0.0946
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:01:54
+                                    ETA: 00:35:34
+
+################################################################################
+[1m                           Learning iteration 51/1000                           [0m 
+
+                            Total steps: 2555904 
+                       Steps per second: 23035 
+                        Collection time: 1.964s 
+                          Learning time: 0.170s 
+                        Mean value loss: 0.1372
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 9.2552
+                            Mean reward: 4.18
+                    Mean episode length: 81.63
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1600
+                       DK2/body_error_m: 0.1627
+                    DK2/joint_error_rad: 0.0948
+--------------------------------------------------------------------------------
+                         Iteration time: 2.13s
+                           Time elapsed: 00:01:56
+                                    ETA: 00:35:30
+
+################################################################################
+[1m                           Learning iteration 52/1000                           [0m 
+
+                            Total steps: 2605056 
+                       Steps per second: 23299 
+                        Collection time: 1.963s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.1428
+                    Mean surrogate loss: -0.0104
+                      Mean entropy loss: 9.2156
+                            Mean reward: 4.07
+                    Mean episode length: 79.75
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1611
+                       DK2/body_error_m: 0.1643
+                    DK2/joint_error_rad: 0.0951
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:01:58
+                                    ETA: 00:35:25
+
+################################################################################
+[1m                           Learning iteration 53/1000                           [0m 
+
+                            Total steps: 2654208 
+                       Steps per second: 23714 
+                        Collection time: 1.911s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.1517
+                    Mean surrogate loss: -0.0103
+                      Mean entropy loss: 9.1663
+                            Mean reward: 4.74
+                    Mean episode length: 89.83
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1623
+                       DK2/body_error_m: 0.1657
+                    DK2/joint_error_rad: 0.0953
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:02:01
+                                    ETA: 00:35:20
+
+################################################################################
+[1m                           Learning iteration 54/1000                           [0m 
+
+                            Total steps: 2703360 
+                       Steps per second: 22346 
+                        Collection time: 2.045s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.1621
+                    Mean surrogate loss: -0.0107
+                      Mean entropy loss: 9.1180
+                            Mean reward: 4.76
+                    Mean episode length: 92.51
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1652
+                       DK2/body_error_m: 0.1683
+                    DK2/joint_error_rad: 0.0959
+--------------------------------------------------------------------------------
+                         Iteration time: 2.20s
+                           Time elapsed: 00:02:03
+                                    ETA: 00:35:17
+
+################################################################################
+[1m                           Learning iteration 55/1000                           [0m 
+
+                            Total steps: 2752512 
+                       Steps per second: 22285 
+                        Collection time: 2.058s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.1803
+                    Mean surrogate loss: -0.0085
+                      Mean entropy loss: 9.0721
+                            Mean reward: 4.91
+                    Mean episode length: 92.75
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1616
+                       DK2/body_error_m: 0.1659
+                    DK2/joint_error_rad: 0.0960
+--------------------------------------------------------------------------------
+                         Iteration time: 2.21s
+                           Time elapsed: 00:02:05
+                                    ETA: 00:35:14
+
+################################################################################
+[1m                           Learning iteration 56/1000                           [0m 
+
+                            Total steps: 2801664 
+                       Steps per second: 23242 
+                        Collection time: 1.968s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.1792
+                    Mean surrogate loss: -0.0099
+                      Mean entropy loss: 9.0244
+                            Mean reward: 4.85
+                    Mean episode length: 90.46
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1629
+                       DK2/body_error_m: 0.1670
+                    DK2/joint_error_rad: 0.0960
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:02:07
+                                    ETA: 00:35:10
+
+################################################################################
+[1m                           Learning iteration 57/1000                           [0m 
+
+                            Total steps: 2850816 
+                       Steps per second: 23674 
+                        Collection time: 1.926s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.2009
+                    Mean surrogate loss: -0.0115
+                      Mean entropy loss: 8.9849
+                            Mean reward: 5.13
+                    Mean episode length: 93.04
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1631
+                       DK2/body_error_m: 0.1671
+                    DK2/joint_error_rad: 0.0958
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:02:09
+                                    ETA: 00:35:05
+
+################################################################################
+[1m                           Learning iteration 58/1000                           [0m 
+
+                            Total steps: 2899968 
+                       Steps per second: 23579 
+                        Collection time: 1.935s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.1955
+                    Mean surrogate loss: -0.0098
+                      Mean entropy loss: 8.9441
+                            Mean reward: 5.55
+                    Mean episode length: 102.34
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1632
+                       DK2/body_error_m: 0.1680
+                    DK2/joint_error_rad: 0.0959
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:02:11
+                                    ETA: 00:35:00
+
+################################################################################
+[1m                           Learning iteration 59/1000                           [0m 
+
+                            Total steps: 2949120 
+                       Steps per second: 23761 
+                        Collection time: 1.922s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.1938
+                    Mean surrogate loss: -0.0100
+                      Mean entropy loss: 8.8925
+                            Mean reward: 6.07
+                    Mean episode length: 110.97
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1633
+                       DK2/body_error_m: 0.1683
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:02:13
+                                    ETA: 00:34:55
+
+################################################################################
+[1m                           Learning iteration 60/1000                           [0m 
+
+                            Total steps: 2998272 
+                       Steps per second: 23433 
+                        Collection time: 1.949s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.2071
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: 8.8514
+                            Mean reward: 6.56
+                    Mean episode length: 116.49
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1655
+                       DK2/body_error_m: 0.1701
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.10s
+                           Time elapsed: 00:02:15
+                                    ETA: 00:34:51
+
+################################################################################
+[1m                           Learning iteration 61/1000                           [0m 
+
+                            Total steps: 3047424 
+                       Steps per second: 23711 
+                        Collection time: 1.926s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.2245
+                    Mean surrogate loss: -0.0082
+                      Mean entropy loss: 8.8153
+                            Mean reward: 6.94
+                    Mean episode length: 122.17
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1634
+                       DK2/body_error_m: 0.1684
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:02:17
+                                    ETA: 00:34:47
+
+################################################################################
+[1m                           Learning iteration 62/1000                           [0m 
+
+                            Total steps: 3096576 
+                       Steps per second: 24191 
+                        Collection time: 1.864s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.2290
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: 8.7907
+                            Mean reward: 7.54
+                    Mean episode length: 131.52
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1614
+                       DK2/body_error_m: 0.1664
+                    DK2/joint_error_rad: 0.0962
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:02:19
+                                    ETA: 00:34:41
+
+################################################################################
+[1m                           Learning iteration 63/1000                           [0m 
+
+                            Total steps: 3145728 
+                       Steps per second: 24681 
+                        Collection time: 1.846s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.2227
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 8.7461
+                            Mean reward: 6.83
+                    Mean episode length: 116.78
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1601
+                       DK2/body_error_m: 0.1650
+                    DK2/joint_error_rad: 0.0958
+--------------------------------------------------------------------------------
+                         Iteration time: 1.99s
+                           Time elapsed: 00:02:21
+                                    ETA: 00:34:36
+
+################################################################################
+[1m                           Learning iteration 64/1000                           [0m 
+
+                            Total steps: 3194880 
+                       Steps per second: 24535 
+                        Collection time: 1.856s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.2190
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 8.6961
+                            Mean reward: 8.43
+                    Mean episode length: 142.11
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1649
+                       DK2/body_error_m: 0.1696
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.00s
+                           Time elapsed: 00:02:23
+                                    ETA: 00:34:31
+
+################################################################################
+[1m                           Learning iteration 65/1000                           [0m 
+
+                            Total steps: 3244032 
+                       Steps per second: 24076 
+                        Collection time: 1.882s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.2093
+                    Mean surrogate loss: -0.0072
+                      Mean entropy loss: 8.6717
+                            Mean reward: 7.46
+                    Mean episode length: 126.74
+                        Mean action std: 0.36
+                       DK2/root_error_m: 0.1627
+                       DK2/body_error_m: 0.1679
+                    DK2/joint_error_rad: 0.0963
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:02:26
+                                    ETA: 00:34:26
+
+################################################################################
+[1m                           Learning iteration 66/1000                           [0m 
+
+                            Total steps: 3293184 
+                       Steps per second: 23915 
+                        Collection time: 1.908s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.2058
+                    Mean surrogate loss: -0.0108
+                      Mean entropy loss: 8.6279
+                            Mean reward: 8.54
+                    Mean episode length: 144.73
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1639
+                       DK2/body_error_m: 0.1691
+                    DK2/joint_error_rad: 0.0958
+--------------------------------------------------------------------------------
+                         Iteration time: 2.06s
+                           Time elapsed: 00:02:28
+                                    ETA: 00:34:21
+
+################################################################################
+[1m                           Learning iteration 67/1000                           [0m 
+
+                            Total steps: 3342336 
+                       Steps per second: 22296 
+                        Collection time: 2.045s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.2416
+                    Mean surrogate loss: -0.0103
+                      Mean entropy loss: 8.6008
+                            Mean reward: 9.11
+                    Mean episode length: 149.88
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1641
+                       DK2/body_error_m: 0.1693
+                    DK2/joint_error_rad: 0.0958
+--------------------------------------------------------------------------------
+                         Iteration time: 2.20s
+                           Time elapsed: 00:02:30
+                                    ETA: 00:34:19
+
+################################################################################
+[1m                           Learning iteration 68/1000                           [0m 
+
+                            Total steps: 3391488 
+                       Steps per second: 22498 
+                        Collection time: 2.036s 
+                          Learning time: 0.149s 
+                        Mean value loss: 0.2205
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 8.5640
+                            Mean reward: 8.62
+                    Mean episode length: 141.54
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1597
+                       DK2/body_error_m: 0.1656
+                    DK2/joint_error_rad: 0.0957
+--------------------------------------------------------------------------------
+                         Iteration time: 2.18s
+                           Time elapsed: 00:02:32
+                                    ETA: 00:34:17
+
+################################################################################
+[1m                           Learning iteration 69/1000                           [0m 
+
+                            Total steps: 3440640 
+                       Steps per second: 22455 
+                        Collection time: 2.038s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.2396
+                    Mean surrogate loss: -0.0067
+                      Mean entropy loss: 8.5389
+                            Mean reward: 10.44
+                    Mean episode length: 169.45
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1590
+                       DK2/body_error_m: 0.1641
+                    DK2/joint_error_rad: 0.0960
+--------------------------------------------------------------------------------
+                         Iteration time: 2.19s
+                           Time elapsed: 00:02:34
+                                    ETA: 00:34:14
+
+################################################################################
+[1m                           Learning iteration 70/1000                           [0m 
+
+                            Total steps: 3489792 
+                       Steps per second: 23342 
+                        Collection time: 1.955s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.2180
+                    Mean surrogate loss: -0.0075
+                      Mean entropy loss: 8.5070
+                            Mean reward: 10.07
+                    Mean episode length: 161.78
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1583
+                       DK2/body_error_m: 0.1640
+                    DK2/joint_error_rad: 0.0963
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:02:36
+                                    ETA: 00:34:11
+
+################################################################################
+[1m                           Learning iteration 71/1000                           [0m 
+
+                            Total steps: 3538944 
+                       Steps per second: 23053 
+                        Collection time: 1.970s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.2155
+                    Mean surrogate loss: -0.0095
+                      Mean entropy loss: 8.4821
+                            Mean reward: 10.78
+                    Mean episode length: 172.03
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1529
+                       DK2/body_error_m: 0.1594
+                    DK2/joint_error_rad: 0.0955
+--------------------------------------------------------------------------------
+                         Iteration time: 2.13s
+                           Time elapsed: 00:02:38
+                                    ETA: 00:34:07
+
+################################################################################
+[1m                           Learning iteration 72/1000                           [0m 
+
+                            Total steps: 3588096 
+                       Steps per second: 22068 
+                        Collection time: 2.064s 
+                          Learning time: 0.164s 
+                        Mean value loss: 0.1894
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: 8.4588
+                            Mean reward: 12.26
+                    Mean episode length: 190.83
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1514
+                       DK2/body_error_m: 0.1580
+                    DK2/joint_error_rad: 0.0959
+--------------------------------------------------------------------------------
+                         Iteration time: 2.23s
+                           Time elapsed: 00:02:41
+                                    ETA: 00:34:05
+
+################################################################################
+[1m                           Learning iteration 73/1000                           [0m 
+
+                            Total steps: 3637248 
+                       Steps per second: 23426 
+                        Collection time: 1.940s 
+                          Learning time: 0.159s 
+                        Mean value loss: 0.1981
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: 8.4418
+                            Mean reward: 11.80
+                    Mean episode length: 187.32
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1494
+                       DK2/body_error_m: 0.1560
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.10s
+                           Time elapsed: 00:02:43
+                                    ETA: 00:34:02
+
+################################################################################
+[1m                           Learning iteration 74/1000                           [0m 
+
+                            Total steps: 3686400 
+                       Steps per second: 22782 
+                        Collection time: 2.010s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.1710
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: 8.4072
+                            Mean reward: 12.76
+                    Mean episode length: 196.89
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1481
+                       DK2/body_error_m: 0.1547
+                    DK2/joint_error_rad: 0.0966
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:02:45
+                                    ETA: 00:33:59
+
+################################################################################
+[1m                           Learning iteration 75/1000                           [0m 
+
+                            Total steps: 3735552 
+                       Steps per second: 21627 
+                        Collection time: 2.111s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.1771
+                    Mean surrogate loss: -0.0092
+                      Mean entropy loss: 8.3825
+                            Mean reward: 11.97
+                    Mean episode length: 183.73
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1467
+                       DK2/body_error_m: 0.1530
+                    DK2/joint_error_rad: 0.0961
+--------------------------------------------------------------------------------
+                         Iteration time: 2.27s
+                           Time elapsed: 00:02:47
+                                    ETA: 00:33:58
+
+################################################################################
+[1m                           Learning iteration 76/1000                           [0m 
+
+                            Total steps: 3784704 
+                       Steps per second: 23323 
+                        Collection time: 1.949s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.1506
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 8.3507
+                            Mean reward: 11.96
+                    Mean episode length: 179.99
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1448
+                       DK2/body_error_m: 0.1509
+                    DK2/joint_error_rad: 0.0956
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:02:49
+                                    ETA: 00:33:54
+
+################################################################################
+[1m                           Learning iteration 77/1000                           [0m 
+
+                            Total steps: 3833856 
+                       Steps per second: 22926 
+                        Collection time: 1.972s 
+                          Learning time: 0.172s 
+                        Mean value loss: 0.1668
+                    Mean surrogate loss: -0.0086
+                      Mean entropy loss: 8.3201
+                            Mean reward: 15.05
+                    Mean episode length: 229.43
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1450
+                       DK2/body_error_m: 0.1506
+                    DK2/joint_error_rad: 0.0951
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:02:51
+                                    ETA: 00:33:51
+
+################################################################################
+[1m                           Learning iteration 78/1000                           [0m 
+
+                            Total steps: 3883008 
+                       Steps per second: 23474 
+                        Collection time: 1.948s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.1242
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 8.3060
+                            Mean reward: 14.39
+                    Mean episode length: 215.05
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1418
+                       DK2/body_error_m: 0.1470
+                    DK2/joint_error_rad: 0.0954
+--------------------------------------------------------------------------------
+                         Iteration time: 2.09s
+                           Time elapsed: 00:02:53
+                                    ETA: 00:33:48
+
+################################################################################
+[1m                           Learning iteration 79/1000                           [0m 
+
+                            Total steps: 3932160 
+                       Steps per second: 23436 
+                        Collection time: 1.943s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.1047
+                    Mean surrogate loss: -0.0090
+                      Mean entropy loss: 8.2918
+                            Mean reward: 15.49
+                    Mean episode length: 232.02
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1398
+                       DK2/body_error_m: 0.1447
+                    DK2/joint_error_rad: 0.0950
+--------------------------------------------------------------------------------
+                         Iteration time: 2.10s
+                           Time elapsed: 00:02:56
+                                    ETA: 00:33:44
+
+################################################################################
+[1m                           Learning iteration 80/1000                           [0m 
+
+                            Total steps: 3981312 
+                       Steps per second: 22832 
+                        Collection time: 1.997s 
+                          Learning time: 0.155s 
+                        Mean value loss: 0.1017
+                    Mean surrogate loss: -0.0097
+                      Mean entropy loss: 8.2687
+                            Mean reward: 16.70
+                    Mean episode length: 249.31
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1376
+                       DK2/body_error_m: 0.1425
+                    DK2/joint_error_rad: 0.0945
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:02:58
+                                    ETA: 00:33:42
+
+################################################################################
+[1m                           Learning iteration 81/1000                           [0m 
+
+                            Total steps: 4030464 
+                       Steps per second: 23980 
+                        Collection time: 1.899s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.1259
+                    Mean surrogate loss: -0.0091
+                      Mean entropy loss: 8.2307
+                            Mean reward: 14.76
+                    Mean episode length: 221.34
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1344
+                       DK2/body_error_m: 0.1395
+                    DK2/joint_error_rad: 0.0939
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:03:00
+                                    ETA: 00:33:38
+
+################################################################################
+[1m                           Learning iteration 82/1000                           [0m 
+
+                            Total steps: 4079616 
+                       Steps per second: 24248 
+                        Collection time: 1.881s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.1107
+                    Mean surrogate loss: -0.0088
+                      Mean entropy loss: 8.2018
+                            Mean reward: 15.03
+                    Mean episode length: 222.65
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1286
+                       DK2/body_error_m: 0.1343
+                    DK2/joint_error_rad: 0.0942
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:03:02
+                                    ETA: 00:33:34
+
+################################################################################
+[1m                           Learning iteration 83/1000                           [0m 
+
+                            Total steps: 4128768 
+                       Steps per second: 23223 
+                        Collection time: 1.954s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.1065
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 8.1655
+                            Mean reward: 18.41
+                    Mean episode length: 272.86
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1237
+                       DK2/body_error_m: 0.1293
+                    DK2/joint_error_rad: 0.0934
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:03:04
+                                    ETA: 00:33:31
+
+################################################################################
+[1m                           Learning iteration 84/1000                           [0m 
+
+                            Total steps: 4177920 
+                       Steps per second: 23918 
+                        Collection time: 1.901s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0985
+                    Mean surrogate loss: -0.0089
+                      Mean entropy loss: 8.1351
+                            Mean reward: 16.31
+                    Mean episode length: 240.98
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1163
+                       DK2/body_error_m: 0.1224
+                    DK2/joint_error_rad: 0.0927
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:03:06
+                                    ETA: 00:33:27
+
+################################################################################
+[1m                           Learning iteration 85/1000                           [0m 
+
+                            Total steps: 4227072 
+                       Steps per second: 22195 
+                        Collection time: 2.057s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0872
+                    Mean surrogate loss: -0.0069
+                      Mean entropy loss: 8.0787
+                            Mean reward: 17.54
+                    Mean episode length: 257.25
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1126
+                       DK2/body_error_m: 0.1188
+                    DK2/joint_error_rad: 0.0925
+--------------------------------------------------------------------------------
+                         Iteration time: 2.21s
+                           Time elapsed: 00:03:08
+                                    ETA: 00:33:25
+
+################################################################################
+[1m                           Learning iteration 86/1000                           [0m 
+
+                            Total steps: 4276224 
+                       Steps per second: 22851 
+                        Collection time: 2.003s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0901
+                    Mean surrogate loss: -0.0089
+                      Mean entropy loss: 8.0141
+                            Mean reward: 18.47
+                    Mean episode length: 267.91
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1079
+                       DK2/body_error_m: 0.1144
+                    DK2/joint_error_rad: 0.0921
+--------------------------------------------------------------------------------
+                         Iteration time: 2.15s
+                           Time elapsed: 00:03:10
+                                    ETA: 00:33:22
+
+################################################################################
+[1m                           Learning iteration 87/1000                           [0m 
+
+                            Total steps: 4325376 
+                       Steps per second: 22179 
+                        Collection time: 2.069s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.0716
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 7.9607
+                            Mean reward: 16.43
+                    Mean episode length: 238.30
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1056
+                       DK2/body_error_m: 0.1118
+                    DK2/joint_error_rad: 0.0919
+--------------------------------------------------------------------------------
+                         Iteration time: 2.22s
+                           Time elapsed: 00:03:13
+                                    ETA: 00:33:20
+
+################################################################################
+[1m                           Learning iteration 88/1000                           [0m 
+
+                            Total steps: 4374528 
+                       Steps per second: 23209 
+                        Collection time: 1.980s 
+                          Learning time: 0.138s 
+                        Mean value loss: 0.1161
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: 7.9380
+                            Mean reward: 17.64
+                    Mean episode length: 256.28
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1048
+                       DK2/body_error_m: 0.1107
+                    DK2/joint_error_rad: 0.0914
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:03:15
+                                    ETA: 00:33:17
+
+################################################################################
+[1m                           Learning iteration 89/1000                           [0m 
+
+                            Total steps: 4423680 
+                       Steps per second: 24242 
+                        Collection time: 1.887s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0826
+                    Mean surrogate loss: -0.0082
+                      Mean entropy loss: 7.9225
+                            Mean reward: 17.71
+                    Mean episode length: 255.02
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1050
+                       DK2/body_error_m: 0.1108
+                    DK2/joint_error_rad: 0.0915
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:03:17
+                                    ETA: 00:33:14
+
+################################################################################
+[1m                           Learning iteration 90/1000                           [0m 
+
+                            Total steps: 4472832 
+                       Steps per second: 23940 
+                        Collection time: 1.905s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0979
+                    Mean surrogate loss: -0.0087
+                      Mean entropy loss: 7.8947
+                            Mean reward: 16.31
+                    Mean episode length: 233.91
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1062
+                       DK2/body_error_m: 0.1116
+                    DK2/joint_error_rad: 0.0912
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:03:19
+                                    ETA: 00:33:10
+
+################################################################################
+[1m                           Learning iteration 91/1000                           [0m 
+
+                            Total steps: 4521984 
+                       Steps per second: 24454 
+                        Collection time: 1.865s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0684
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 7.8686
+                            Mean reward: 16.29
+                    Mean episode length: 231.07
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1066
+                       DK2/body_error_m: 0.1120
+                    DK2/joint_error_rad: 0.0907
+--------------------------------------------------------------------------------
+                         Iteration time: 2.01s
+                           Time elapsed: 00:03:21
+                                    ETA: 00:33:06
+
+################################################################################
+[1m                           Learning iteration 92/1000                           [0m 
+
+                            Total steps: 4571136 
+                       Steps per second: 24313 
+                        Collection time: 1.861s 
+                          Learning time: 0.160s 
+                        Mean value loss: 0.0806
+                    Mean surrogate loss: -0.0068
+                      Mean entropy loss: 7.8426
+                            Mean reward: 16.84
+                    Mean episode length: 238.19
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1065
+                       DK2/body_error_m: 0.1118
+                    DK2/joint_error_rad: 0.0903
+--------------------------------------------------------------------------------
+                         Iteration time: 2.02s
+                           Time elapsed: 00:03:23
+                                    ETA: 00:33:02
+
+################################################################################
+[1m                           Learning iteration 93/1000                           [0m 
+
+                            Total steps: 4620288 
+                       Steps per second: 22756 
+                        Collection time: 2.009s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0854
+                    Mean surrogate loss: -0.0089
+                      Mean entropy loss: 7.8131
+                            Mean reward: 18.45
+                    Mean episode length: 261.64
+                        Mean action std: 0.35
+                       DK2/root_error_m: 0.1070
+                       DK2/body_error_m: 0.1121
+                    DK2/joint_error_rad: 0.0907
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:03:25
+                                    ETA: 00:33:00
+
+################################################################################
+[1m                           Learning iteration 94/1000                           [0m 
+
+                            Total steps: 4669440 
+                       Steps per second: 23796 
+                        Collection time: 1.912s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.1056
+                    Mean surrogate loss: -0.0083
+                      Mean entropy loss: 7.7816
+                            Mean reward: 17.10
+                    Mean episode length: 242.64
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1062
+                       DK2/body_error_m: 0.1112
+                    DK2/joint_error_rad: 0.0903
+--------------------------------------------------------------------------------
+                         Iteration time: 2.07s
+                           Time elapsed: 00:03:27
+                                    ETA: 00:32:56
+
+################################################################################
+[1m                           Learning iteration 95/1000                           [0m 
+
+                            Total steps: 4718592 
+                       Steps per second: 24211 
+                        Collection time: 1.874s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0860
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 7.7552
+                            Mean reward: 16.17
+                    Mean episode length: 227.93
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1061
+                       DK2/body_error_m: 0.1111
+                    DK2/joint_error_rad: 0.0906
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:03:29
+                                    ETA: 00:32:53
+
+################################################################################
+[1m                           Learning iteration 96/1000                           [0m 
+
+                            Total steps: 4767744 
+                       Steps per second: 23208 
+                        Collection time: 1.973s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0945
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 7.7303
+                            Mean reward: 16.90
+                    Mean episode length: 236.24
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1045
+                       DK2/body_error_m: 0.1093
+                    DK2/joint_error_rad: 0.0904
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:03:31
+                                    ETA: 00:32:50
+
+################################################################################
+[1m                           Learning iteration 97/1000                           [0m 
+
+                            Total steps: 4816896 
+                       Steps per second: 22600 
+                        Collection time: 2.012s 
+                          Learning time: 0.163s 
+                        Mean value loss: 0.0833
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 7.7032
+                            Mean reward: 15.92
+                    Mean episode length: 224.87
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1034
+                       DK2/body_error_m: 0.1082
+                    DK2/joint_error_rad: 0.0897
+--------------------------------------------------------------------------------
+                         Iteration time: 2.17s
+                           Time elapsed: 00:03:33
+                                    ETA: 00:32:48
+
+################################################################################
+[1m                           Learning iteration 98/1000                           [0m 
+
+                            Total steps: 4866048 
+                       Steps per second: 21791 
+                        Collection time: 2.087s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0770
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 7.6694
+                            Mean reward: 17.53
+                    Mean episode length: 244.99
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1032
+                       DK2/body_error_m: 0.1077
+                    DK2/joint_error_rad: 0.0893
+--------------------------------------------------------------------------------
+                         Iteration time: 2.26s
+                           Time elapsed: 00:03:36
+                                    ETA: 00:32:46
+
+################################################################################
+[1m                           Learning iteration 99/1000                           [0m 
+
+                            Total steps: 4915200 
+                       Steps per second: 22963 
+                        Collection time: 2.000s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0778
+                    Mean surrogate loss: -0.0075
+                      Mean entropy loss: 7.6283
+                            Mean reward: 16.94
+                    Mean episode length: 237.59
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1032
+                       DK2/body_error_m: 0.1076
+                    DK2/joint_error_rad: 0.0889
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:03:38
+                                    ETA: 00:32:44
+
+################################################################################
+[1m                          Learning iteration 100/1000                           [0m 
+
+                            Total steps: 4964352 
+                       Steps per second: 24692 
+                        Collection time: 1.866s 
+                          Learning time: 0.125s 
+                        Mean value loss: 0.0583
+                    Mean surrogate loss: -0.0084
+                      Mean entropy loss: 7.5817
+                            Mean reward: 18.52
+                    Mean episode length: 258.64
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1016
+                       DK2/body_error_m: 0.1057
+                    DK2/joint_error_rad: 0.0883
+--------------------------------------------------------------------------------
+                         Iteration time: 1.99s
+                           Time elapsed: 00:03:40
+                                    ETA: 00:32:40
+
+################################################################################
+[1m                          Learning iteration 101/1000                           [0m 
+
+                            Total steps: 5013504 
+                       Steps per second: 23227 
+                        Collection time: 1.960s 
+                          Learning time: 0.156s 
+                        Mean value loss: 0.0848
+                    Mean surrogate loss: -0.0080
+                      Mean entropy loss: 7.5371
+                            Mean reward: 17.46
+                    Mean episode length: 242.58
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1004
+                       DK2/body_error_m: 0.1047
+                    DK2/joint_error_rad: 0.0885
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:03:42
+                                    ETA: 00:32:37
+
+################################################################################
+[1m                          Learning iteration 102/1000                           [0m 
+
+                            Total steps: 5062656 
+                       Steps per second: 24551 
+                        Collection time: 1.837s 
+                          Learning time: 0.165s 
+                        Mean value loss: 0.0629
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: 7.5065
+                            Mean reward: 17.20
+                    Mean episode length: 238.11
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1008
+                       DK2/body_error_m: 0.1045
+                    DK2/joint_error_rad: 0.0884
+--------------------------------------------------------------------------------
+                         Iteration time: 2.00s
+                           Time elapsed: 00:03:44
+                                    ETA: 00:32:33
+
+################################################################################
+[1m                          Learning iteration 103/1000                           [0m 
+
+                            Total steps: 5111808 
+                       Steps per second: 23529 
+                        Collection time: 1.949s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0626
+                    Mean surrogate loss: -0.0080
+                      Mean entropy loss: 7.4733
+                            Mean reward: 16.93
+                    Mean episode length: 233.08
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.1002
+                       DK2/body_error_m: 0.1040
+                    DK2/joint_error_rad: 0.0877
+--------------------------------------------------------------------------------
+                         Iteration time: 2.09s
+                           Time elapsed: 00:03:46
+                                    ETA: 00:32:30
+
+################################################################################
+[1m                          Learning iteration 104/1000                           [0m 
+
+                            Total steps: 5160960 
+                       Steps per second: 23273 
+                        Collection time: 1.970s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0853
+                    Mean surrogate loss: -0.0056
+                      Mean entropy loss: 7.4485
+                            Mean reward: 16.39
+                    Mean episode length: 224.86
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0993
+                       DK2/body_error_m: 0.1031
+                    DK2/joint_error_rad: 0.0878
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:03:48
+                                    ETA: 00:32:28
+
+################################################################################
+[1m                          Learning iteration 105/1000                           [0m 
+
+                            Total steps: 5210112 
+                       Steps per second: 24953 
+                        Collection time: 1.824s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.0627
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 7.4112
+                            Mean reward: 16.94
+                    Mean episode length: 233.57
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0981
+                       DK2/body_error_m: 0.1022
+                    DK2/joint_error_rad: 0.0873
+--------------------------------------------------------------------------------
+                         Iteration time: 1.97s
+                           Time elapsed: 00:03:50
+                                    ETA: 00:32:24
+
+################################################################################
+[1m                          Learning iteration 106/1000                           [0m 
+
+                            Total steps: 5259264 
+                       Steps per second: 24098 
+                        Collection time: 1.898s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0641
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 7.3589
+                            Mean reward: 17.21
+                    Mean episode length: 236.41
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0970
+                       DK2/body_error_m: 0.1012
+                    DK2/joint_error_rad: 0.0872
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:03:52
+                                    ETA: 00:32:20
+
+################################################################################
+[1m                          Learning iteration 107/1000                           [0m 
+
+                            Total steps: 5308416 
+                       Steps per second: 24799 
+                        Collection time: 1.842s 
+                          Learning time: 0.140s 
+                        Mean value loss: 0.0696
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 7.3136
+                            Mean reward: 18.28
+                    Mean episode length: 250.11
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0954
+                       DK2/body_error_m: 0.0995
+                    DK2/joint_error_rad: 0.0868
+--------------------------------------------------------------------------------
+                         Iteration time: 1.98s
+                           Time elapsed: 00:03:54
+                                    ETA: 00:32:17
+
+################################################################################
+[1m                          Learning iteration 108/1000                           [0m 
+
+                            Total steps: 5357568 
+                       Steps per second: 24594 
+                        Collection time: 1.841s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0649
+                    Mean surrogate loss: -0.0081
+                      Mean entropy loss: 7.2868
+                            Mean reward: 17.24
+                    Mean episode length: 235.68
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0956
+                       DK2/body_error_m: 0.0996
+                    DK2/joint_error_rad: 0.0864
+--------------------------------------------------------------------------------
+                         Iteration time: 2.00s
+                           Time elapsed: 00:03:56
+                                    ETA: 00:32:13
+
+################################################################################
+[1m                          Learning iteration 109/1000                           [0m 
+
+                            Total steps: 5406720 
+                       Steps per second: 24123 
+                        Collection time: 1.891s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.0585
+                    Mean surrogate loss: -0.0073
+                      Mean entropy loss: 7.2572
+                            Mean reward: 19.76
+                    Mean episode length: 269.50
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0964
+                       DK2/body_error_m: 0.1002
+                    DK2/joint_error_rad: 0.0862
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:03:58
+                                    ETA: 00:32:10
+
+################################################################################
+[1m                          Learning iteration 110/1000                           [0m 
+
+                            Total steps: 5455872 
+                       Steps per second: 23224 
+                        Collection time: 1.972s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0690
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 7.2203
+                            Mean reward: 16.96
+                    Mean episode length: 231.66
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0963
+                       DK2/body_error_m: 0.0998
+                    DK2/joint_error_rad: 0.0862
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:04:00
+                                    ETA: 00:32:07
+
+################################################################################
+[1m                          Learning iteration 111/1000                           [0m 
+
+                            Total steps: 5505024 
+                       Steps per second: 23222 
+                        Collection time: 1.956s 
+                          Learning time: 0.161s 
+                        Mean value loss: 0.0878
+                    Mean surrogate loss: -0.0075
+                      Mean entropy loss: 7.1776
+                            Mean reward: 16.93
+                    Mean episode length: 231.79
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0952
+                       DK2/body_error_m: 0.0987
+                    DK2/joint_error_rad: 0.0858
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:04:02
+                                    ETA: 00:32:05
+
+################################################################################
+[1m                          Learning iteration 112/1000                           [0m 
+
+                            Total steps: 5554176 
+                       Steps per second: 23014 
+                        Collection time: 1.985s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0602
+                    Mean surrogate loss: -0.0072
+                      Mean entropy loss: 7.1512
+                            Mean reward: 14.76
+                    Mean episode length: 200.37
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0948
+                       DK2/body_error_m: 0.0983
+                    DK2/joint_error_rad: 0.0853
+--------------------------------------------------------------------------------
+                         Iteration time: 2.14s
+                           Time elapsed: 00:04:04
+                                    ETA: 00:32:02
+
+################################################################################
+[1m                          Learning iteration 113/1000                           [0m 
+
+                            Total steps: 5603328 
+                       Steps per second: 22768 
+                        Collection time: 1.975s 
+                          Learning time: 0.184s 
+                        Mean value loss: 0.0742
+                    Mean surrogate loss: -0.0073
+                      Mean entropy loss: 7.1163
+                            Mean reward: 17.75
+                    Mean episode length: 240.79
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0945
+                       DK2/body_error_m: 0.0978
+                    DK2/joint_error_rad: 0.0856
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:04:07
+                                    ETA: 00:32:00
+
+################################################################################
+[1m                          Learning iteration 114/1000                           [0m 
+
+                            Total steps: 5652480 
+                       Steps per second: 19861 
+                        Collection time: 2.282s 
+                          Learning time: 0.193s 
+                        Mean value loss: 0.0511
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 7.0779
+                            Mean reward: 17.30
+                    Mean episode length: 233.23
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0944
+                       DK2/body_error_m: 0.0977
+                    DK2/joint_error_rad: 0.0854
+--------------------------------------------------------------------------------
+                         Iteration time: 2.47s
+                           Time elapsed: 00:04:09
+                                    ETA: 00:32:00
+
+################################################################################
+[1m                          Learning iteration 115/1000                           [0m 
+
+                            Total steps: 5701632 
+                       Steps per second: 20455 
+                        Collection time: 2.239s 
+                          Learning time: 0.163s 
+                        Mean value loss: 0.0846
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 7.0532
+                            Mean reward: 19.18
+                    Mean episode length: 258.66
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0945
+                       DK2/body_error_m: 0.0978
+                    DK2/joint_error_rad: 0.0853
+--------------------------------------------------------------------------------
+                         Iteration time: 2.40s
+                           Time elapsed: 00:04:11
+                                    ETA: 00:32:00
+
+################################################################################
+[1m                          Learning iteration 116/1000                           [0m 
+
+                            Total steps: 5750784 
+                       Steps per second: 22706 
+                        Collection time: 1.997s 
+                          Learning time: 0.168s 
+                        Mean value loss: 0.0881
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: 7.0464
+                            Mean reward: 16.65
+                    Mean episode length: 225.06
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0948
+                       DK2/body_error_m: 0.0981
+                    DK2/joint_error_rad: 0.0851
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:04:14
+                                    ETA: 00:31:58
+
+################################################################################
+[1m                          Learning iteration 117/1000                           [0m 
+
+                            Total steps: 5799936 
+                       Steps per second: 23208 
+                        Collection time: 1.958s 
+                          Learning time: 0.160s 
+                        Mean value loss: 0.0705
+                    Mean surrogate loss: -0.0079
+                      Mean entropy loss: 7.0346
+                            Mean reward: 19.25
+                    Mean episode length: 259.55
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0939
+                       DK2/body_error_m: 0.0972
+                    DK2/joint_error_rad: 0.0852
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:04:16
+                                    ETA: 00:31:55
+
+################################################################################
+[1m                          Learning iteration 118/1000                           [0m 
+
+                            Total steps: 5849088 
+                       Steps per second: 23861 
+                        Collection time: 1.902s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0696
+                    Mean surrogate loss: -0.0065
+                      Mean entropy loss: 6.9988
+                            Mean reward: 19.39
+                    Mean episode length: 260.06
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0936
+                       DK2/body_error_m: 0.0968
+                    DK2/joint_error_rad: 0.0852
+--------------------------------------------------------------------------------
+                         Iteration time: 2.06s
+                           Time elapsed: 00:04:18
+                                    ETA: 00:31:52
+
+################################################################################
+[1m                          Learning iteration 119/1000                           [0m 
+
+                            Total steps: 5898240 
+                       Steps per second: 23417 
+                        Collection time: 1.955s 
+                          Learning time: 0.144s 
+                        Mean value loss: 0.0573
+                    Mean surrogate loss: -0.0066
+                      Mean entropy loss: 6.9602
+                            Mean reward: 18.52
+                    Mean episode length: 249.82
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0947
+                       DK2/body_error_m: 0.0977
+                    DK2/joint_error_rad: 0.0843
+--------------------------------------------------------------------------------
+                         Iteration time: 2.10s
+                           Time elapsed: 00:04:20
+                                    ETA: 00:31:49
+
+################################################################################
+[1m                          Learning iteration 120/1000                           [0m 
+
+                            Total steps: 5947392 
+                       Steps per second: 24175 
+                        Collection time: 1.883s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0625
+                    Mean surrogate loss: -0.0065
+                      Mean entropy loss: 6.9264
+                            Mean reward: 20.20
+                    Mean episode length: 270.28
+                        Mean action std: 0.34
+                       DK2/root_error_m: 0.0936
+                       DK2/body_error_m: 0.0962
+                    DK2/joint_error_rad: 0.0844
+--------------------------------------------------------------------------------
+                         Iteration time: 2.03s
+                           Time elapsed: 00:04:22
+                                    ETA: 00:31:46
+
+################################################################################
+[1m                          Learning iteration 121/1000                           [0m 
+
+                            Total steps: 5996544 
+                       Steps per second: 22701 
+                        Collection time: 2.017s 
+                          Learning time: 0.148s 
+                        Mean value loss: 0.0518
+                    Mean surrogate loss: -0.0054
+                      Mean entropy loss: 6.8996
+                            Mean reward: 18.29
+                    Mean episode length: 245.10
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0924
+                       DK2/body_error_m: 0.0947
+                    DK2/joint_error_rad: 0.0841
+--------------------------------------------------------------------------------
+                         Iteration time: 2.17s
+                           Time elapsed: 00:04:24
+                                    ETA: 00:31:44
+
+################################################################################
+[1m                          Learning iteration 122/1000                           [0m 
+
+                            Total steps: 6045696 
+                       Steps per second: 23253 
+                        Collection time: 1.963s 
+                          Learning time: 0.151s 
+                        Mean value loss: 0.0739
+                    Mean surrogate loss: -0.0076
+                      Mean entropy loss: 6.8701
+                            Mean reward: 17.70
+                    Mean episode length: 237.09
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0928
+                       DK2/body_error_m: 0.0949
+                    DK2/joint_error_rad: 0.0841
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:04:26
+                                    ETA: 00:31:41
+
+################################################################################
+[1m                          Learning iteration 123/1000                           [0m 
+
+                            Total steps: 6094848 
+                       Steps per second: 24574 
+                        Collection time: 1.853s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.0498
+                    Mean surrogate loss: -0.0071
+                      Mean entropy loss: 6.8360
+                            Mean reward: 17.79
+                    Mean episode length: 238.61
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0930
+                       DK2/body_error_m: 0.0949
+                    DK2/joint_error_rad: 0.0838
+--------------------------------------------------------------------------------
+                         Iteration time: 2.00s
+                           Time elapsed: 00:04:28
+                                    ETA: 00:31:38
+
+################################################################################
+[1m                          Learning iteration 124/1000                           [0m 
+
+                            Total steps: 6144000 
+                       Steps per second: 22790 
+                        Collection time: 1.994s 
+                          Learning time: 0.162s 
+                        Mean value loss: 0.0586
+                    Mean surrogate loss: -0.0057
+                      Mean entropy loss: 6.8139
+                            Mean reward: 18.61
+                    Mean episode length: 248.10
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0917
+                       DK2/body_error_m: 0.0939
+                    DK2/joint_error_rad: 0.0837
+--------------------------------------------------------------------------------
+                         Iteration time: 2.16s
+                           Time elapsed: 00:04:30
+                                    ETA: 00:31:36
+
+################################################################################
+[1m                          Learning iteration 125/1000                           [0m 
+
+                            Total steps: 6193152 
+                       Steps per second: 24343 
+                        Collection time: 1.862s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0826
+                    Mean surrogate loss: -0.0071
+                      Mean entropy loss: 6.7969
+                            Mean reward: 20.18
+                    Mean episode length: 268.51
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0915
+                       DK2/body_error_m: 0.0939
+                    DK2/joint_error_rad: 0.0840
+--------------------------------------------------------------------------------
+                         Iteration time: 2.02s
+                           Time elapsed: 00:04:32
+                                    ETA: 00:31:33
+
+################################################################################
+[1m                          Learning iteration 126/1000                           [0m 
+
+                            Total steps: 6242304 
+                       Steps per second: 24329 
+                        Collection time: 1.874s 
+                          Learning time: 0.146s 
+                        Mean value loss: 0.0423
+                    Mean surrogate loss: -0.0072
+                      Mean entropy loss: 6.7691
+                            Mean reward: 20.46
+                    Mean episode length: 274.38
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0920
+                       DK2/body_error_m: 0.0943
+                    DK2/joint_error_rad: 0.0835
+--------------------------------------------------------------------------------
+                         Iteration time: 2.02s
+                           Time elapsed: 00:04:34
+                                    ETA: 00:31:29
+
+################################################################################
+[1m                          Learning iteration 127/1000                           [0m 
+
+                            Total steps: 6291456 
+                       Steps per second: 23913 
+                        Collection time: 1.889s 
+                          Learning time: 0.166s 
+                        Mean value loss: 0.0854
+                    Mean surrogate loss: -0.0063
+                      Mean entropy loss: 6.7328
+                            Mean reward: 16.03
+                    Mean episode length: 213.68
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0918
+                       DK2/body_error_m: 0.0936
+                    DK2/joint_error_rad: 0.0833
+--------------------------------------------------------------------------------
+                         Iteration time: 2.06s
+                           Time elapsed: 00:04:36
+                                    ETA: 00:31:26
+
+################################################################################
+[1m                          Learning iteration 128/1000                           [0m 
+
+                            Total steps: 6340608 
+                       Steps per second: 23191 
+                        Collection time: 1.965s 
+                          Learning time: 0.154s 
+                        Mean value loss: 0.0748
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: 6.6993
+                            Mean reward: 18.94
+                    Mean episode length: 251.87
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0930
+                       DK2/body_error_m: 0.0945
+                    DK2/joint_error_rad: 0.0834
+--------------------------------------------------------------------------------
+                         Iteration time: 2.12s
+                           Time elapsed: 00:04:39
+                                    ETA: 00:31:24
+
+################################################################################
+[1m                          Learning iteration 129/1000                           [0m 
+
+                            Total steps: 6389760 
+                       Steps per second: 24340 
+                        Collection time: 1.875s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0613
+                    Mean surrogate loss: -0.0070
+                      Mean entropy loss: 6.6718
+                            Mean reward: 18.82
+                    Mean episode length: 253.77
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0952
+                       DK2/body_error_m: 0.0965
+                    DK2/joint_error_rad: 0.0837
+--------------------------------------------------------------------------------
+                         Iteration time: 2.02s
+                           Time elapsed: 00:04:41
+                                    ETA: 00:31:21
+
+################################################################################
+[1m                          Learning iteration 130/1000                           [0m 
+
+                            Total steps: 6438912 
+                       Steps per second: 24094 
+                        Collection time: 1.866s 
+                          Learning time: 0.174s 
+                        Mean value loss: 0.0653
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 6.6459
+                            Mean reward: 17.03
+                    Mean episode length: 227.70
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0961
+                       DK2/body_error_m: 0.0974
+                    DK2/joint_error_rad: 0.0833
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:04:43
+                                    ETA: 00:31:18
+
+################################################################################
+[1m                          Learning iteration 131/1000                           [0m 
+
+                            Total steps: 6488064 
+                       Steps per second: 24455 
+                        Collection time: 1.859s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.1024
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 6.6392
+                            Mean reward: 17.05
+                    Mean episode length: 226.90
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0972
+                       DK2/body_error_m: 0.0982
+                    DK2/joint_error_rad: 0.0834
+--------------------------------------------------------------------------------
+                         Iteration time: 2.01s
+                           Time elapsed: 00:04:45
+                                    ETA: 00:31:15
+
+################################################################################
+[1m                          Learning iteration 132/1000                           [0m 
+
+                            Total steps: 6537216 
+                       Steps per second: 24079 
+                        Collection time: 1.895s 
+                          Learning time: 0.147s 
+                        Mean value loss: 0.0574
+                    Mean surrogate loss: -0.0064
+                      Mean entropy loss: 6.6250
+                            Mean reward: 20.56
+                    Mean episode length: 274.66
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0978
+                       DK2/body_error_m: 0.0986
+                    DK2/joint_error_rad: 0.0831
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:04:47
+                                    ETA: 00:31:12
+
+################################################################################
+[1m                          Learning iteration 133/1000                           [0m 
+
+                            Total steps: 6586368 
+                       Steps per second: 24502 
+                        Collection time: 1.865s 
+                          Learning time: 0.141s 
+                        Mean value loss: 0.0549
+                    Mean surrogate loss: -0.0061
+                      Mean entropy loss: 6.5945
+                            Mean reward: 18.28
+                    Mean episode length: 243.11
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.0995
+                       DK2/body_error_m: 0.1003
+                    DK2/joint_error_rad: 0.0830
+--------------------------------------------------------------------------------
+                         Iteration time: 2.01s
+                           Time elapsed: 00:04:49
+                                    ETA: 00:31:09
+
+################################################################################
+[1m                          Learning iteration 134/1000                           [0m 
+
+                            Total steps: 6635520 
+                       Steps per second: 24032 
+                        Collection time: 1.888s 
+                          Learning time: 0.158s 
+                        Mean value loss: 0.0484
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 6.5618
+                            Mean reward: 19.02
+                    Mean episode length: 252.49
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1009
+                       DK2/body_error_m: 0.1015
+                    DK2/joint_error_rad: 0.0831
+--------------------------------------------------------------------------------
+                         Iteration time: 2.05s
+                           Time elapsed: 00:04:51
+                                    ETA: 00:31:06
+
+################################################################################
+[1m                          Learning iteration 135/1000                           [0m 
+
+                            Total steps: 6684672 
+                       Steps per second: 23669 
+                        Collection time: 1.935s 
+                          Learning time: 0.142s 
+                        Mean value loss: 0.0698
+                    Mean surrogate loss: -0.0071
+                      Mean entropy loss: 6.5255
+                            Mean reward: 18.05
+                    Mean episode length: 240.71
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1025
+                       DK2/body_error_m: 0.1033
+                    DK2/joint_error_rad: 0.0833
+--------------------------------------------------------------------------------
+                         Iteration time: 2.08s
+                           Time elapsed: 00:04:53
+                                    ETA: 00:31:03
+
+################################################################################
+[1m                          Learning iteration 136/1000                           [0m 
+
+                            Total steps: 6733824 
+                       Steps per second: 24855 
+                        Collection time: 1.820s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0443
+                    Mean surrogate loss: -0.0077
+                      Mean entropy loss: 6.4941
+                            Mean reward: 18.32
+                    Mean episode length: 244.71
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1041
+                       DK2/body_error_m: 0.1050
+                    DK2/joint_error_rad: 0.0831
+--------------------------------------------------------------------------------
+                         Iteration time: 1.98s
+                           Time elapsed: 00:04:55
+                                    ETA: 00:31:00
+
+################################################################################
+[1m                          Learning iteration 137/1000                           [0m 
+
+                            Total steps: 6782976 
+                       Steps per second: 24751 
+                        Collection time: 1.847s 
+                          Learning time: 0.139s 
+                        Mean value loss: 0.0670
+                    Mean surrogate loss: -0.0074
+                      Mean entropy loss: 6.4626
+                            Mean reward: 18.05
+                    Mean episode length: 240.30
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1036
+                       DK2/body_error_m: 0.1048
+                    DK2/joint_error_rad: 0.0831
+--------------------------------------------------------------------------------
+                         Iteration time: 1.99s
+                           Time elapsed: 00:04:57
+                                    ETA: 00:30:57
+
+################################################################################
+[1m                          Learning iteration 138/1000                           [0m 
+
+                            Total steps: 6832128 
+                       Steps per second: 23348 
+                        Collection time: 1.960s 
+                          Learning time: 0.145s 
+                        Mean value loss: 0.0738
+                    Mean surrogate loss: -0.0059
+                      Mean entropy loss: 6.4531
+                            Mean reward: 16.77
+                    Mean episode length: 223.09
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1033
+                       DK2/body_error_m: 0.1046
+                    DK2/joint_error_rad: 0.0825
+--------------------------------------------------------------------------------
+                         Iteration time: 2.11s
+                           Time elapsed: 00:04:59
+                                    ETA: 00:30:54
+
+################################################################################
+[1m                          Learning iteration 139/1000                           [0m 
+
+                            Total steps: 6881280 
+                       Steps per second: 24121 
+                        Collection time: 1.888s 
+                          Learning time: 0.150s 
+                        Mean value loss: 0.0725
+                    Mean surrogate loss: -0.0078
+                      Mean entropy loss: 6.4395
+                            Mean reward: 18.90
+                    Mean episode length: 251.21
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1047
+                       DK2/body_error_m: 0.1056
+                    DK2/joint_error_rad: 0.0824
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:05:01
+                                    ETA: 00:30:51
+
+################################################################################
+[1m                          Learning iteration 140/1000                           [0m 
+
+                            Total steps: 6930432 
+                       Steps per second: 23435 
+                        Collection time: 1.937s 
+                          Learning time: 0.160s 
+                        Mean value loss: 0.0794
+                    Mean surrogate loss: -0.0060
+                      Mean entropy loss: 6.4242
+                            Mean reward: 18.48
+                    Mean episode length: 246.67
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1035
+                       DK2/body_error_m: 0.1042
+                    DK2/joint_error_rad: 0.0818
+--------------------------------------------------------------------------------
+                         Iteration time: 2.10s
+                           Time elapsed: 00:05:03
+                                    ETA: 00:30:49
+
+################################################################################
+[1m                          Learning iteration 141/1000                           [0m 
+
+                            Total steps: 6979584 
+                       Steps per second: 24077 
+                        Collection time: 1.885s 
+                          Learning time: 0.157s 
+                        Mean value loss: 0.0450
+                    Mean surrogate loss: -0.0068
+                      Mean entropy loss: 6.4064
+                            Mean reward: 19.73
+                    Mean episode length: 261.89
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1035
+                       DK2/body_error_m: 0.1042
+                    DK2/joint_error_rad: 0.0820
+--------------------------------------------------------------------------------
+                         Iteration time: 2.04s
+                           Time elapsed: 00:05:05
+                                    ETA: 00:30:46
+
+################################################################################
+[1m                          Learning iteration 142/1000                           [0m 
+
+                            Total steps: 7028736 
+                       Steps per second: 25219 
+                        Collection time: 1.796s 
+                          Learning time: 0.153s 
+                        Mean value loss: 0.0782
+                    Mean surrogate loss: -0.0056
+                      Mean entropy loss: 6.3760
+                            Mean reward: 18.18
+                    Mean episode length: 240.41
+                        Mean action std: 0.33
+                       DK2/root_error_m: 0.1016
+                       DK2/body_error_m: 0.1022
+                    DK2/joint_error_rad: 0.0825
+--------------------------------------------------------------------------------
+                         Iteration time: 1.95s
+                           Time elapsed: 00:05:07
+                                    ETA: 00:30:43
+

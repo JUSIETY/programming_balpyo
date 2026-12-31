@@ -1,0 +1,28 @@
+﻿file,action,equipment,description_ko,frames,fps,duration_s,main_limb,game_event_frame,measured_key_frame,game_handle,game_animation,source_khm
+door_open/rifle_door_open.csv,door_open,rifle,문 열기(기본),32,30,1.0333,left_hand,,19,opendoor,rifle_character_dooropen,khm/rifle/door_open.khm
+door_open/rifle_door_open_left.csv,door_open,rifle,문 열기(게임의 left 버전),32,30,1.0333,left_hand,,16,opendoor_l,rifle_character_dooropen_l,khm/rifle/door_open_left.khm
+door_open/rifle_door_open_right.csv,door_open,rifle,문 열기(게임의 right 버전),32,30,1.0333,left_hand,,6,opendoor_r,rifle_character_dooropen_r,khm/rifle/door_open_right.khm
+door_kick/rifle_door_kick_front.csv,door_kick,rifle,정면 문 차기,43,30,1.4000,right_foot,22,23,kickdoor,rifle_character_doorkick,khm/rifle/door_kick.khm
+door_kick/rifle_door_kick_left.csv,door_kick,rifle,왼발로 왼쪽 앞 대각선 차기,66,30,2.1667,left_foot,22,33,kickdoor_l,rifle_character_doorkick_l,khm/rifle/door_kick_back_left.khm
+door_kick/rifle_door_kick_right.csv,door_kick,rifle,오른발로 오른쪽 앞 대각선 차기,73,30,2.4000,right_foot,22,37,kickdoor_r,rifle_character_doorkick_r,khm/rifle/door_kick_back_right.khm
+door_open/pistol_door_open.csv,door_open,pistol,문 열기(기본),32,30,1.0333,left_hand,,19,opendoor,pistol_character_dooropen,khm/pistol/door_open.khm
+door_open/pistol_door_open_left.csv,door_open,pistol,문 열기(게임의 left 버전),32,30,1.0333,left_hand,,16,opendoor_l,pistol_character_dooropen_l,khm/pistol/door_open_left.khm
+door_open/pistol_door_open_right.csv,door_open,pistol,문 열기(게임의 right 버전),32,30,1.0333,left_hand,,6,opendoor_r,pistol_character_dooropen_r,khm/pistol/door_open_right.khm
+door_kick/pistol_door_kick_front.csv,door_kick,pistol,정면 문 차기,43,30,1.4000,right_foot,22,23,kickdoor,pistol_character_doorkick,khm/pistol/door_kick.khm
+door_open/shield_door_open.csv,door_open,shield,문 열기(기본),32,30,1.0333,right_hand,,20,opendoor,pistol_shield_character_dooropen,khm/pistol_shield/door_open.khm
+door_kick/shield_door_kick_front.csv,door_kick,shield,정면 문 차기,43,30,1.4000,right_foot,19,23,kickdoor,pistol_shield_character_doorkick,khm/pistol_shield/door_kick.khm
+door_kick/shield_door_kick_left.csv,door_kick,shield,왼발로 왼쪽 앞 대각선 차기,66,30,2.1667,left_foot,,33,kickdoor_l,pistol_shield_character_doorkick_l,khm/pistol_shield/door_kick_back_left.khm
+door_kick/shield_door_kick_right.csv,door_kick,shield,오른발로 오른쪽 앞 대각선 차기,73,30,2.4000,right_foot,,37,kickdoor_r,pistol_shield_character_doorkick_r,khm/pistol_shield/door_kick_back_right.khm
+door_open/unarmed_door_open.csv,door_open,unarmed,문 열기(기본),43,30,1.4000,right_hand,,24,opendoor,unarmed_dooropen,khm/unarmed/door_open.khm
+grenade_throw/grenade_throw_low_right_hand.csv,grenade_throw,grenade,"아래로 던지기, 오른손",56,30,1.8333,right_hand,36,33,grenade_throw_low_right,grenade_throw_low_right,khm/unarmed/grenade_throw_low_right.khm
+grenade_throw/grenade_throw_low_left_hand.csv,grenade_throw,grenade,"아래로 던지기, 왼손",66,30,2.1667,left_hand,42,39,grenade_throw_low_left,grenade_throw_low_left,khm/unarmed/grenade_throw_low_left.khm
+grenade_throw/grenade_throw_high_right_hand.csv,grenade_throw,grenade,"머리 위로 던지기, 오른손",61,30,2.0000,right_hand,33,35,grenade_throw_top_right,grenade_throw_top_right,khm/unarmed/grenade_throw_top_right.khm
+grenade_throw/grenade_throw_corner_right_hand.csv,grenade_throw,grenade,"코너 던지기, 오른손",81,30,2.6667,right_hand,41,41,grenade_throw_corner_right,grenade_throw_corner_right,khm/unarmed/grenade_throw_corner_right.khm
+grenade_throw/grenade_throw_corner_left_hand.csv,grenade_throw,grenade,"코너 던지기, 왼손",81,30,2.6667,left_hand,41,41,grenade_throw_corner_left,grenade_throw_corner_left,khm/unarmed/grenade_throw_corner_left.khm
+grenade_throw/grenade_throw_crouched_left_hand.csv,grenade_throw,grenade,"앉아서 던지기, 왼손",92,30,3.0333,left_hand,67,65,grenade_crouched,grenade_crouched,khm/unarmed/grenade_crouched.khm
+grenade_throw/shield_grenade_throw_low_right_hand.csv,grenade_throw,shield_grenade,"아래로 던지기, 오른손",56,30,1.8333,right_hand,36,35,grenade_throw_low_right,grenade_shield_throw_low_right,khm/unarmed/grenade_shield_throw_low_right.khm
+grenade_throw/shield_grenade_throw_high_right_hand.csv,grenade_throw,shield_grenade,"머리 위로 던지기, 오른손",56,30,1.8333,right_hand,33,35,grenade_throw_top_right,grenade_shield_throw_top_right,khm/unarmed/grenade_shield_throw_top_right.khm
+grenade_throw/shield_grenade_throw_corner_right_hand.csv,grenade_throw,shield_grenade,"코너 던지기, 오른손",81,30,2.6667,right_hand,41,41,grenade_throw_corner_right,grenade_shield_throw_corner_right,khm/unarmed/grenade_shield_throw_corner_right.khm
+melee/melee_kick_front.csv,melee,grenade_or_device,근접한 적 발로 차기(수류탄/장비를 들었을 때),43,30,1.4000,right_foot,22,23,melee,rifle_character_doorkick,khm/rifle/door_kick.khm
+melee/melee_gun_strike.csv,melee,rifle_or_pistol,근접한 적 총으로 치기(발은 고정),21,30,0.6667,right_hand,7,9,melee,rifle_character_hit,khm/rifle/hit_in_face.khm
+melee/melee_shield_bash.csv,melee,shield,근접한 적 방패로 밀치기(발은 고정),21,30,0.6667,left_hand,7,9,melee,pistol_shield_character_hit,khm/pistol_shield/hit_in_face.khm

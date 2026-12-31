@@ -1,0 +1,20 @@
+{
+ "learned": [
+  "kick_left",
+  "kick_right",
+  "open",
+  "throw",
+  "curtain"
+ ],
+ "aim_deg": 35.0,
+ "success": {
+  "walk": 0.957,
+  "turn": 0.897,
+  "kick_left": 0.873,
+  "kick_right": 0.832,
+  "open": 0.885,
+  "throw": 0.8,
+  "curtain": 0.925
+ },
+ "test": "밀치면서 본 시험 (push 0.45)"
+}
